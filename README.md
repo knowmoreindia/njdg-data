@@ -4,19 +4,19 @@ How many cases are pending in each of India's 765 court districts, read from the
 
 NJDG only ever shows today's numbers. This repo keeps the days.
 
-**Latest week (2026-W46, read 2026-11-09):** 5.22 crore cases pending in district and taluka courts, 5,21,75,978 in all. 1.13 crore civil, 4.09 crore criminal.
+**Latest week (2026-W48, read 2026-11-29):** 5.29 crore cases pending in district and taluka courts, 5,28,75,914 in all. 1.13 crore civil, 4.16 crore criminal.
 
 ## At a glance
 
 | Table | Rows | Period | Where |
 | --- | ---: | --- | --- |
-| daily | 13,768 | 2026-11-09 to 2026-11-28 | `data/daily/2026-11.csv` |
+| daily | 14,533 | 2026-11-09 to 2026-11-29 | `data/daily/2026-11.csv` |
 | daily-gaps | 2 | 2026-11-17 to 2026-11-26 | `data/daily/gaps.csv` |
-| districts-history | 765 | 2026-11-09 | `data/districts-history.csv` |
-| district-measures | 1,31,023 | 2026-11-09 | `data/latest/district-measures.csv` |
-| national-history | 309 | 2018-11-22 to 2026-11-28 | `data/national/history.csv` |
+| districts-history | 1,530 | 2026-11-09 to 2026-11-29 | `data/districts-history.csv` |
+| district-measures | 1,31,047 | 2026-11-29 | `data/latest/district-measures.csv` |
+| national-history | 310 | 2018-11-22 to 2026-11-29 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| runs | 21 | 2026-11-09 to 2026-11-28 | `data/runs.csv` |
+| runs | 23 | 2026-11-09 to 2026-11-29 | `data/runs.csv` |
 
 ## Quick start
 
@@ -39,12 +39,12 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/weekly/<week>/district-measures.csv` | The weekly detail in long form: 7 age bands, case types, stages, year of filing, purpose of the next hearing, and cases filed and disposed of each year |
 | `data/districts-history.csv` | Every weekly `districts.csv` stacked |
 | `data/latest/` | The newest weekly files, and the full snapshot as JSON |
-| `data/national/history.csv` | All-India figures back to 22 November 2018, 309 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
+| `data/national/history.csv` | All-India figures back to 22 November 2018, 310 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
 | `data/daily/gaps.csv` | Districts missing on a given day, and why |
 | `data/runs.csv` | A log of every read, including ones that failed |
 | `codebook.csv` | Every column and what it counts (also as `datapackage.json`) |
 
-1 weekly snapshot so far. District readings start on 9 November 2026.
+2 weekly snapshots so far. District readings start on 9 November 2026.
 
 ## Going further back
 
@@ -68,14 +68,14 @@ District figures start when this repo did, because NJDG doesn't publish its past
 
 ## How to cite
 
-Know More India, *NJDG data*, version 2026-11-09, https://github.com/knowmoreindia/njdg-data. Licensed CC BY 4.0.
+Know More India, *NJDG data*, version 2026-11-29, https://github.com/knowmoreindia/njdg-data. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_njdg_data,
   author = {{Know More India}},
   title = {NJDG data},
   year = {2026},
-  version = {2026-11-09},
+  version = {2026-11-29},
   howpublished = {\url{https://github.com/knowmoreindia/njdg-data}}
 }
 ```
