@@ -10,13 +10,13 @@ NJDG only ever shows today's numbers. This repo keeps the days.
 
 | Table | Rows | Period | Where |
 | --- | ---: | --- | --- |
-| daily | 14,533 | 2026-11-09 to 2026-11-29 | `data/daily/2026-11.csv` |
+| daily | 15,298 | 2026-11-09 to 2026-11-30 | `data/daily/2026-11.csv` |
 | daily-gaps | 2 | 2026-11-17 to 2026-11-26 | `data/daily/gaps.csv` |
 | districts-history | 1,530 | 2026-11-09 to 2026-11-29 | `data/districts-history.csv` |
 | district-measures | 1,31,047 | 2026-11-29 | `data/latest/district-measures.csv` |
-| national-history | 310 | 2018-11-22 to 2026-11-29 | `data/national/history.csv` |
+| national-history | 311 | 2018-11-22 to 2026-11-30 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| runs | 23 | 2026-11-09 to 2026-11-29 | `data/runs.csv` |
+| runs | 24 | 2026-11-09 to 2026-11-30 | `data/runs.csv` |
 
 ## Quick start
 
@@ -39,7 +39,7 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/weekly/<week>/district-measures.csv` | The weekly detail in long form: 7 age bands, case types, stages, year of filing, purpose of the next hearing, and cases filed and disposed of each year |
 | `data/districts-history.csv` | Every weekly `districts.csv` stacked |
 | `data/latest/` | The newest weekly files, and the full snapshot as JSON |
-| `data/national/history.csv` | All-India figures back to 22 November 2018, 310 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
+| `data/national/history.csv` | All-India figures back to 22 November 2018, 311 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
 | `data/daily/gaps.csv` | Districts missing on a given day, and why |
 | `data/runs.csv` | A log of every read, including ones that failed |
 | `codebook.csv` | Every column and what it counts (also as `datapackage.json`) |
