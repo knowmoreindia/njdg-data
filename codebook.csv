@@ -123,12 +123,39 @@ data/national/history.csv,stage_preparation_criminal,integer,"Pending cases at p
 data/national/gaps.csv,captured_at,datetime,"When the archived copy was captured, UTC"
 data/national/gaps.csv,source,string,
 data/national/gaps.csv,reason,string,Why the copy gave no row
+data/high-courts/history.csv,read_on,date,"Day NJDG was read, in India"
+data/high-courts/history.csv,pending_civil,integer,Pending civil cases in all High Courts
+data/high-courts/history.csv,pending_criminal,integer,Pending criminal cases in all High Courts
+data/high-courts/history.csv,pending,integer,"Pending cases in all High Courts, civil and criminal together, as NJDG prints the total"
+data/high-courts/history.csv,over_1_year_civil,integer,"Pending civil cases filed more than 1 year ago, all High Courts"
+data/high-courts/history.csv,over_1_year_criminal,integer,"Pending criminal cases filed more than 1 year ago, all High Courts"
+data/high-courts/history.csv,over_1_year,integer,"Pending cases filed more than 1 year ago, all High Courts"
+data/high-courts/courts.csv,read_on,date,"Day NJDG was read, in India"
+data/high-courts/courts.csv,id,string,"Slug of the High Court's name without the words High Court, like allahabad or punjab-and-haryana"
+data/high-courts/courts.csv,high_court,string,As NJDG names it in its High Court list
+data/high-courts/courts.csv,njdg_code,string,NJDG's code for the High Court
+data/high-courts/courts.csv,pending_civil,integer,Pending civil cases in the High Court
+data/high-courts/courts.csv,pending_criminal,integer,Pending criminal cases in the High Court
+data/high-courts/courts.csv,pending,integer,"Pending cases in the High Court, civil and criminal together, as NJDG prints the total"
+data/high-courts/courts.csv,disposed_civil,integer,"Civil cases disposed of, as NJDG's summary report counts them"
+data/high-courts/courts.csv,disposed_criminal,integer,"Criminal cases disposed of, as NJDG's summary report counts them"
+data/high-courts/courts.csv,disposed,integer,"Cases disposed of, civil and criminal together"
+data/high-courts/courts.csv,orders_uploaded,integer,"Orders and judgments uploaded, as NJDG's summary report counts them"
+data/high-courts/measures/<YYYY-MM>.csv,read_on,date,"Day NJDG was read, in India"
+data/high-courts/measures/<YYYY-MM>.csv,kind,string,Civil or criminal cases
+data/high-courts/measures/<YYYY-MM>.csv,measure,string,"age_band, matter_type, case_type, stage and filing_year count pending cases in all High Courts; filed and disposed count cases in a year"
+data/high-courts/measures/<YYYY-MM>.csv,label,string,"As NJDG labels it, or the year for filing_year, filed and disposed"
+data/high-courts/measures/<YYYY-MM>.csv,cases,integer,Number of cases
+data/supreme-court/history.csv,read_on,date,"Day NJDG was read, in India"
+data/supreme-court/history.csv,pending_civil,integer,Pending civil cases in the Supreme Court
+data/supreme-court/history.csv,pending_criminal,integer,Pending criminal cases in the Supreme Court
+data/supreme-court/history.csv,pending,integer,"Pending cases in the Supreme Court, civil and criminal together, as NJDG prints the total"
 data/runs.csv,read_on,date,"Day NJDG was read, in India"
-data/runs.csv,run,string,daily reads each district's dashboard page; weekly reads the full civil and criminal detail
+data/runs.csv,run,string,daily reads each district's dashboard page; weekly reads the full civil and criminal detail; high_courts reads the High Court dashboard; supreme_court reads the Supreme Court dashboard headline
 data/runs.csv,started_at,datetime,"When the run started, UTC"
 data/runs.csv,finished_at,datetime,"When the run ended, UTC"
 data/runs.csv,requests,integer,Requests sent to NJDG in this run. Pages already saved earlier that day are not requested again
-data/runs.csv,rows,integer,District rows written
-data/runs.csv,gaps,integer,Districts with no row from this run
+data/runs.csv,rows,integer,"Rows written: districts for daily and weekly, High Courts for high_courts, 1 for supreme_court"
+data/runs.csv,gaps,integer,"Districts, or High Courts, with no row from this run"
 data/runs.csv,status,string,failed means nothing from this run was written
 data/runs.csv,note,string,"What failed, or what changed in NJDG's district list"

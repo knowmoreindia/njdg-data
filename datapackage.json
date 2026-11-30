@@ -700,10 +700,187 @@
       }
     },
     {
+      "name": "high-courts-history",
+      "path": "data/high-courts/history.csv",
+      "format": "csv",
+      "description": "All High Courts by day, from NJDG's High Court dashboard",
+      "schema": {
+        "fields": [
+          {
+            "name": "read_on",
+            "type": "date",
+            "description": "Day NJDG was read, in India"
+          },
+          {
+            "name": "pending_civil",
+            "type": "integer",
+            "description": "Pending civil cases in all High Courts"
+          },
+          {
+            "name": "pending_criminal",
+            "type": "integer",
+            "description": "Pending criminal cases in all High Courts"
+          },
+          {
+            "name": "pending",
+            "type": "integer",
+            "description": "Pending cases in all High Courts, civil and criminal together, as NJDG prints the total"
+          },
+          {
+            "name": "over_1_year_civil",
+            "type": "integer",
+            "description": "Pending civil cases filed more than 1 year ago, all High Courts"
+          },
+          {
+            "name": "over_1_year_criminal",
+            "type": "integer",
+            "description": "Pending criminal cases filed more than 1 year ago, all High Courts"
+          },
+          {
+            "name": "over_1_year",
+            "type": "integer",
+            "description": "Pending cases filed more than 1 year ago, all High Courts"
+          }
+        ]
+      }
+    },
+    {
+      "name": "high-courts",
+      "path": "data/high-courts/courts.csv",
+      "format": "csv",
+      "description": "One row per High Court per day, from NJDG's High Court summary report",
+      "schema": {
+        "fields": [
+          {
+            "name": "read_on",
+            "type": "date",
+            "description": "Day NJDG was read, in India"
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Slug of the High Court's name without the words High Court, like allahabad or punjab-and-haryana"
+          },
+          {
+            "name": "high_court",
+            "type": "string",
+            "description": "As NJDG names it in its High Court list"
+          },
+          {
+            "name": "njdg_code",
+            "type": "string",
+            "description": "NJDG's code for the High Court"
+          },
+          {
+            "name": "pending_civil",
+            "type": "integer",
+            "description": "Pending civil cases in the High Court"
+          },
+          {
+            "name": "pending_criminal",
+            "type": "integer",
+            "description": "Pending criminal cases in the High Court"
+          },
+          {
+            "name": "pending",
+            "type": "integer",
+            "description": "Pending cases in the High Court, civil and criminal together, as NJDG prints the total"
+          },
+          {
+            "name": "disposed_civil",
+            "type": "integer",
+            "description": "Civil cases disposed of, as NJDG's summary report counts them"
+          },
+          {
+            "name": "disposed_criminal",
+            "type": "integer",
+            "description": "Criminal cases disposed of, as NJDG's summary report counts them"
+          },
+          {
+            "name": "disposed",
+            "type": "integer",
+            "description": "Cases disposed of, civil and criminal together"
+          },
+          {
+            "name": "orders_uploaded",
+            "type": "integer",
+            "description": "Orders and judgments uploaded, as NJDG's summary report counts them"
+          }
+        ]
+      }
+    },
+    {
+      "name": "high-court-measures",
+      "path": [
+        "data/high-courts/measures/2026-11.csv"
+      ],
+      "format": "csv",
+      "description": "All High Courts together by day, one row per case kind and figure",
+      "schema": {
+        "fields": [
+          {
+            "name": "read_on",
+            "type": "date",
+            "description": "Day NJDG was read, in India"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Civil or criminal cases"
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "age_band, matter_type, case_type, stage and filing_year count pending cases in all High Courts; filed and disposed count cases in a year"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "As NJDG labels it, or the year for filing_year, filed and disposed"
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Number of cases"
+          }
+        ]
+      }
+    },
+    {
+      "name": "supreme-court-history",
+      "path": "data/supreme-court/history.csv",
+      "format": "csv",
+      "description": "The Supreme Court by day, from NJDG's Supreme Court dashboard",
+      "schema": {
+        "fields": [
+          {
+            "name": "read_on",
+            "type": "date",
+            "description": "Day NJDG was read, in India"
+          },
+          {
+            "name": "pending_civil",
+            "type": "integer",
+            "description": "Pending civil cases in the Supreme Court"
+          },
+          {
+            "name": "pending_criminal",
+            "type": "integer",
+            "description": "Pending criminal cases in the Supreme Court"
+          },
+          {
+            "name": "pending",
+            "type": "integer",
+            "description": "Pending cases in the Supreme Court, civil and criminal together, as NJDG prints the total"
+          }
+        ]
+      }
+    },
+    {
       "name": "runs",
       "path": "data/runs.csv",
       "format": "csv",
-      "description": "Every daily and weekly run",
+      "description": "Every run: district daily and weekly, High Courts and Supreme Court",
       "schema": {
         "fields": [
           {
@@ -714,7 +891,7 @@
           {
             "name": "run",
             "type": "string",
-            "description": "daily reads each district's dashboard page; weekly reads the full civil and criminal detail"
+            "description": "daily reads each district's dashboard page; weekly reads the full civil and criminal detail; high_courts reads the High Court dashboard; supreme_court reads the Supreme Court dashboard headline"
           },
           {
             "name": "started_at",
@@ -734,12 +911,12 @@
           {
             "name": "rows",
             "type": "integer",
-            "description": "District rows written"
+            "description": "Rows written: districts for daily and weekly, High Courts for high_courts, 1 for supreme_court"
           },
           {
             "name": "gaps",
             "type": "integer",
-            "description": "Districts with no row from this run"
+            "description": "Districts, or High Courts, with no row from this run"
           },
           {
             "name": "status",

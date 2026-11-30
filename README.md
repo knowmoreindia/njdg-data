@@ -1,6 +1,6 @@
 # NJDG data
 
-How many cases are pending in each of India's 765 court districts, read from the [National Judicial Data Grid](https://njdg.ecourts.gov.in/njdg_v3/) every day, with a fuller breakdown every week.
+How many cases are pending in each of India's 765 court districts, read from the [National Judicial Data Grid](https://njdg.ecourts.gov.in/njdg_v3/) every day, with a fuller breakdown every week. High Courts and the Supreme Court are read every day too, from NJDG's [High Court](https://njdg.ecourts.gov.in/hcnjdg_v2/) and [Supreme Court](https://scdg.sci.gov.in/scnjdg/) dashboards.
 
 NJDG only ever shows today's numbers. This repo keeps the days.
 
@@ -16,7 +16,11 @@ NJDG only ever shows today's numbers. This repo keeps the days.
 | district-measures | 1,31,047 | 2026-11-29 | `data/latest/district-measures.csv` |
 | national-history | 311 | 2018-11-22 to 2026-11-30 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| runs | 24 | 2026-11-09 to 2026-11-30 | `data/runs.csv` |
+| high-courts-history | 1 | 2026-11-30 | `data/high-courts/history.csv` |
+| high-courts | 25 | 2026-11-30 | `data/high-courts/courts.csv` |
+| high-court-measures | 295 | 2026-11-30 | `data/high-courts/measures/2026-11.csv` |
+| supreme-court-history | 1 | 2026-11-30 | `data/supreme-court/history.csv` |
+| runs | 26 | 2026-11-09 to 2026-11-30 | `data/runs.csv` |
 
 ## Quick start
 
@@ -40,6 +44,10 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/districts-history.csv` | Every weekly `districts.csv` stacked |
 | `data/latest/` | The newest weekly files, and the full snapshot as JSON |
 | `data/national/history.csv` | All-India figures back to 22 November 2018, 311 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
+| `data/high-courts/history.csv` | All High Courts by day: pending civil, criminal and total, and how many were filed more than a year ago |
+| `data/high-courts/courts.csv` | A row per High Court per day: pending and disposed of, civil and criminal, and orders uploaded, from NJDG's summary report |
+| `data/high-courts/measures/<YYYY-MM>.csv` | All High Courts together, by day, in long form: 7 age bands, matter types, case types, stages, year of filing, and cases filed and disposed of each year |
+| `data/supreme-court/history.csv` | The Supreme Court by day: pending civil, criminal and total |
 | `data/daily/gaps.csv` | Districts missing on a given day, and why |
 | `data/runs.csv` | A log of every read, including ones that failed |
 | `codebook.csv` | Every column and what it counts (also as `datapackage.json`) |
@@ -64,6 +72,7 @@ District figures start when this repo did, because NJDG doesn't publish its past
 - The daily page shows 5 age bands, the weekly detail 7. On the daily page NJDG's bands can add up to slightly more than the pending figure beside them (at most 0.22% when this started). Both are kept as shown.
 - Case types cover NJDG's main types only, so they can add up to a little less than pending. Stages and purposes skip cases with none recorded, and NJDG sometimes lists the same label twice.
 - `filed` and `disposed` for the current year run up to the day read.
+- High Court and Supreme Court readings start on 30 November 2026. For the Supreme Court only the headline is kept, because the breakdowns on its NJDG page don't add up to it.
 - No case-level or party data, and nothing behind NJDG's CAPTCHA.
 
 ## How to cite
