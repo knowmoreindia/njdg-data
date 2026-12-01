@@ -10,17 +10,17 @@ NJDG only ever shows today's numbers. This repo keeps the days.
 
 | Table | Rows | Period | Where |
 | --- | ---: | --- | --- |
-| daily | 15,298 | 2026-11-09 to 2026-11-30 | `data/daily/2026-11.csv` |
+| daily | 16,063 | 2026-11-09 to 2026-12-01 | `data/daily/` (2 files) |
 | daily-gaps | 2 | 2026-11-17 to 2026-11-26 | `data/daily/gaps.csv` |
 | districts-history | 1,530 | 2026-11-09 to 2026-11-29 | `data/districts-history.csv` |
 | district-measures | 1,31,047 | 2026-11-29 | `data/latest/district-measures.csv` |
-| national-history | 311 | 2018-11-22 to 2026-11-30 | `data/national/history.csv` |
+| national-history | 312 | 2018-11-22 to 2026-12-01 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| high-courts-history | 1 | 2026-11-30 | `data/high-courts/history.csv` |
-| high-courts | 25 | 2026-11-30 | `data/high-courts/courts.csv` |
-| high-court-measures | 295 | 2026-11-30 | `data/high-courts/measures/2026-11.csv` |
-| supreme-court-history | 1 | 2026-11-30 | `data/supreme-court/history.csv` |
-| runs | 26 | 2026-11-09 to 2026-11-30 | `data/runs.csv` |
+| high-courts-history | 2 | 2026-11-30 to 2026-12-01 | `data/high-courts/history.csv` |
+| high-courts | 50 | 2026-11-30 to 2026-12-01 | `data/high-courts/courts.csv` |
+| high-court-measures | 590 | 2026-11-30 to 2026-12-01 | `data/high-courts/measures/` (2 files) |
+| supreme-court-history | 2 | 2026-11-30 to 2026-12-01 | `data/supreme-court/history.csv` |
+| runs | 29 | 2026-11-09 to 2026-12-01 | `data/runs.csv` |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/weekly/<week>/district-measures.csv` | The weekly detail in long form: 7 age bands, case types, stages, year of filing, purpose of the next hearing, and cases filed and disposed of each year |
 | `data/districts-history.csv` | Every weekly `districts.csv` stacked |
 | `data/latest/` | The newest weekly files, and the full snapshot as JSON |
-| `data/national/history.csv` | All-India figures back to 22 November 2018, 311 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
+| `data/national/history.csv` | All-India figures back to 22 November 2018, 312 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
 | `data/high-courts/history.csv` | All High Courts by day: pending civil, criminal and total, and how many were filed more than a year ago |
 | `data/high-courts/courts.csv` | A row per High Court per day: pending and disposed of, civil and criminal, and orders uploaded, from NJDG's summary report |
 | `data/high-courts/measures/<YYYY-MM>.csv` | All High Courts together, by day, in long form: 7 age bands, matter types, case types, stages, year of filing, and cases filed and disposed of each year |
