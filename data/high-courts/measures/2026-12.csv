@@ -589,3 +589,298 @@ read_on,kind,measure,label,cases
 2026-12-02,criminal,disposed,2020,540561
 2026-12-02,criminal,disposed,2019,931784
 2026-12-02,criminal,disposed,2018,781844
+2026-12-03,civil,age_band,0 to 1 Years,1332891
+2026-12-03,civil,age_band,1 to 3 Years,777462
+2026-12-03,civil,age_band,3 to 5 Years,483525
+2026-12-03,civil,age_band,5 to 10 Years,898706
+2026-12-03,civil,age_band,10 to 20 Years,672415
+2026-12-03,civil,age_band,20 to 30 Years,231819
+2026-12-03,civil,age_band,Above 30 Years,49853
+2026-12-03,civil,matter_type,Writ Petition,1813412
+2026-12-03,civil,matter_type,Second Appeal,312232
+2026-12-03,civil,matter_type,First Appeal,498334
+2026-12-03,civil,matter_type,Appeal,397826
+2026-12-03,civil,matter_type,Case/Petition,249932
+2026-12-03,civil,matter_type,Revision,98871
+2026-12-03,civil,matter_type,Reference,9768
+2026-12-03,civil,matter_type,Suit,32254
+2026-12-03,civil,matter_type,Review,24170
+2026-12-03,civil,matter_type,Application,402434
+2026-12-03,civil,case_type,Regular,2009966
+2026-12-03,civil,case_type,Misc,622525
+2026-12-03,civil,case_type,Original,202450
+2026-12-03,civil,case_type,Contempt,156939
+2026-12-03,civil,case_type,Against Order,154245
+2026-12-03,civil,case_type,Interim/Interlocutary Application,117785
+2026-12-03,civil,case_type,Other,104348
+2026-12-03,civil,case_type,Motor Accident Claim,78367
+2026-12-03,civil,case_type,Arising out of Writ Petition,50407
+2026-12-03,civil,case_type,Tax/Excise/Duty/Cess,40017
+2026-12-03,civil,case_type,Special Subjects,31815
+2026-12-03,civil,case_type,Service matters,27882
+2026-12-03,civil,case_type,Land related,23699
+2026-12-03,civil,case_type,Bail,21426
+2026-12-03,civil,case_type,Testamentary/Matrimonial,19687
+2026-12-03,civil,case_type,Arbitration,16349
+2026-12-03,civil,case_type,LPA,16234
+2026-12-03,civil,case_type,Cross Objection,15567
+2026-12-03,civil,case_type,Commercial,15274
+2026-12-03,civil,case_type,PIL,13382
+2026-12-03,civil,case_type,Company,12214
+2026-12-03,civil,case_type,Execution,5955
+2026-12-03,civil,case_type,Special Jurisdiction,2692
+2026-12-03,civil,case_type,Labour Industrial,1529
+2026-12-03,civil,case_type,Election,1007
+2026-12-03,civil,case_type,Habeas Corpus,544
+2026-12-03,civil,case_type,Industry/Bank/Finance/Insurance/Insolvancy,530
+2026-12-03,civil,case_type,Admirality,312
+2026-12-03,civil,case_type,Suo Motu,186
+2026-12-03,civil,case_type,Leave to file Appeal/Petition,116
+2026-12-03,civil,case_type,Conviction,81
+2026-12-03,civil,case_type,Filed by Govt.,5
+2026-12-03,civil,case_type,Jail,3
+2026-12-03,civil,case_type,Receiver,1
+2026-12-03,civil,case_type,Recrimination,1
+2026-12-03,civil,stage,ADMISSION,1066334
+2026-12-03,civil,stage,ORDERS,533833
+2026-12-03,civil,stage,HEARING,364527
+2026-12-03,civil,stage,FINAL HEARING,121709
+2026-12-03,civil,stage,STEPS,111423
+2026-12-03,civil,stage,PROBLEM,61032
+2026-12-03,civil,stage,S.T. MINUTES,35544
+2026-12-03,civil,stage,COMPLIANCE,35248
+2026-12-03,civil,stage,ALERTS,30660
+2026-12-03,civil,stage,ISSUES,29056
+2026-12-03,civil,stage,MENTIONING,23156
+2026-12-03,civil,stage,DISPOSAL,14051
+2026-12-03,civil,stage,PART HEARD,7881
+2026-12-03,civil,stage,ADR,5461
+2026-12-03,civil,stage,LOK-ADALAT,4474
+2026-12-03,civil,stage,JUDGEMENT,4251
+2026-12-03,civil,stage,EVIDENCE,2828
+2026-12-03,civil,stage,WITHDRAWAL,520
+2026-12-03,civil,stage,RESTORATION,64
+2026-12-03,civil,filing_year,2026,748010
+2026-12-03,civil,filing_year,2025,584881
+2026-12-03,civil,filing_year,2024,426841
+2026-12-03,civil,filing_year,2023,350621
+2026-12-03,civil,filing_year,2022,280701
+2026-12-03,civil,filing_year,2021,202824
+2026-12-03,civil,filing_year,2020,155391
+2026-12-03,civil,filing_year,2019,228769
+2026-12-03,civil,filing_year,2018,209116
+2026-12-03,civil,filing_year,2017,167480
+2026-12-03,civil,filing_year,2016,137950
+2026-12-03,civil,filing_year,2015,106366
+2026-12-03,civil,filing_year,2014,97045
+2026-12-03,civil,filing_year,2013,79404
+2026-12-03,civil,filing_year,2012,70141
+2026-12-03,civil,filing_year,2011,63238
+2026-12-03,civil,filing_year,2010,59969
+2026-12-03,civil,filing_year,2009,53788
+2026-12-03,civil,filing_year,2008,50922
+2026-12-03,civil,filing_year,2007,46369
+2026-12-03,civil,filing_year,2006,45173
+2026-12-03,civil,filing_year,2005,45632
+2026-12-03,civil,filing_year,2004,39169
+2026-12-03,civil,filing_year,2003,36358
+2026-12-03,civil,filing_year,2002,29252
+2026-12-03,civil,filing_year,2001,25561
+2026-12-03,civil,filing_year,2000,15191
+2026-12-03,civil,filing_year,1999,13547
+2026-12-03,civil,filing_year,1998,11927
+2026-12-03,civil,filing_year,1997,9487
+2026-12-03,civil,filing_year,1996,5695
+2026-12-03,civil,filing_year,1995,5040
+2026-12-03,civil,filing_year,1994,4451
+2026-12-03,civil,filing_year,1993,4814
+2026-12-03,civil,filing_year,1992,3763
+2026-12-03,civil,filing_year,1991,3018
+2026-12-03,civil,filing_year,1990,3075
+2026-12-03,civil,filing_year,1989,3073
+2026-12-03,civil,filing_year,1988,3025
+2026-12-03,civil,filing_year,1987,3124
+2026-12-03,civil,filing_year,1986,3308
+2026-12-03,civil,filing_year,1985,3052
+2026-12-03,civil,filing_year,1984,3726
+2026-12-03,civil,filing_year,1983,1662
+2026-12-03,civil,filing_year,1982,1133
+2026-12-03,civil,filing_year,1981,880
+2026-12-03,civil,filing_year,1980,745
+2026-12-03,civil,filing_year,1979,571
+2026-12-03,civil,filing_year,1978,433
+2026-12-03,civil,filing_year,1977,259
+2026-12-03,civil,filing_year,1976,216
+2026-12-03,civil,filing_year,1975,110
+2026-12-03,civil,filing_year,1974,36
+2026-12-03,civil,filing_year,1973,55
+2026-12-03,civil,filing_year,1972,23
+2026-12-03,civil,filing_year,1971,47
+2026-12-03,civil,filing_year,1970,19
+2026-12-03,civil,filing_year,1969,17
+2026-12-03,civil,filing_year,1968,39
+2026-12-03,civil,filing_year,1967,29
+2026-12-03,civil,filing_year,1966,17
+2026-12-03,civil,filing_year,1965,25
+2026-12-03,civil,filing_year,1964,7
+2026-12-03,civil,filing_year,1963,8
+2026-12-03,civil,filing_year,1962,2
+2026-12-03,civil,filing_year,1961,5
+2026-12-03,civil,filing_year,1960,22
+2026-12-03,civil,filing_year,1959,6
+2026-12-03,civil,filing_year,1958,5
+2026-12-03,civil,filing_year,1957,6
+2026-12-03,civil,filing_year,1955,3
+2026-12-03,civil,filing_year,1954,2
+2026-12-03,civil,filing_year,1952,2
+2026-12-03,civil,filed,2026,1422107
+2026-12-03,civil,filed,2025,1511689
+2026-12-03,civil,filed,2024,1365525
+2026-12-03,civil,filed,2023,1302523
+2026-12-03,civil,filed,2022,1231936
+2026-12-03,civil,filed,2021,1034287
+2026-12-03,civil,filed,2020,780398
+2026-12-03,civil,filed,2019,1219381
+2026-12-03,civil,filed,2018,1220831
+2026-12-03,civil,disposed,2026,1336650
+2026-12-03,civil,disposed,2025,1407054
+2026-12-03,civil,disposed,2024,1317821
+2026-12-03,civil,disposed,2023,1272435
+2026-12-03,civil,disposed,2022,1173983
+2026-12-03,civil,disposed,2021,844615
+2026-12-03,civil,disposed,2020,563700
+2026-12-03,civil,disposed,2019,1387905
+2026-12-03,civil,disposed,2018,1032424
+2026-12-03,criminal,age_band,0 to 1 Years,669364
+2026-12-03,criminal,age_band,1 to 3 Years,343556
+2026-12-03,criminal,age_band,3 to 5 Years,179027
+2026-12-03,criminal,age_band,5 to 10 Years,347353
+2026-12-03,criminal,age_band,10 to 20 Years,367325
+2026-12-03,criminal,age_band,20 to 30 Years,99384
+2026-12-03,criminal,age_band,Above 30 Years,23172
+2026-12-03,criminal,matter_type,Writ Petition,94644
+2026-12-03,criminal,matter_type,Second Appeal,6
+2026-12-03,criminal,matter_type,First Appeal,1413
+2026-12-03,criminal,matter_type,Appeal,780122
+2026-12-03,criminal,matter_type,Case/Petition,238209
+2026-12-03,criminal,matter_type,Revision,261760
+2026-12-03,criminal,matter_type,Reference,496
+2026-12-03,criminal,matter_type,Suit,0
+2026-12-03,criminal,matter_type,Review,41
+2026-12-03,criminal,matter_type,Application,448217
+2026-12-03,criminal,case_type,Regular,725531
+2026-12-03,criminal,case_type,Misc,272425
+2026-12-03,criminal,case_type,Conviction,247491
+2026-12-03,criminal,case_type,Original,243866
+2026-12-03,criminal,case_type,Bail,140832
+2026-12-03,criminal,case_type,Jail,51162
+2026-12-03,criminal,case_type,Other,39247
+2026-12-03,criminal,case_type,Filed by Govt.,21314
+2026-12-03,criminal,case_type,Against Order,14696
+2026-12-03,criminal,case_type,Leave to file Appeal/Petition,10310
+2026-12-03,criminal,case_type,Acquittal,7643
+2026-12-03,criminal,case_type,Interim/Interlocutary Application,6828
+2026-12-03,criminal,case_type,Testamentary/Matrimonial,5414
+2026-12-03,criminal,case_type,Habeas Corpus,3258
+2026-12-03,criminal,case_type,Execution,2822
+2026-12-03,criminal,case_type,Contempt,921
+2026-12-03,criminal,case_type,Special Jurisdiction,295
+2026-12-03,criminal,case_type,PIL,217
+2026-12-03,criminal,case_type,Admirality,183
+2026-12-03,criminal,case_type,Death,135
+2026-12-03,criminal,case_type,Suo Motu,85
+2026-12-03,criminal,case_type,Company,69
+2026-12-03,criminal,case_type,Special Subjects,4
+2026-12-03,criminal,case_type,Hills,2
+2026-12-03,criminal,case_type,Tax/Excise/Duty/Cess,1
+2026-12-03,criminal,stage,ORDERS,446590
+2026-12-03,criminal,stage,ADMISSION,333999
+2026-12-03,criminal,stage,HEARING,139086
+2026-12-03,criminal,stage,FINAL HEARING,85536
+2026-12-03,criminal,stage,STEPS,39516
+2026-12-03,criminal,stage,COMPLIANCE,19307
+2026-12-03,criminal,stage,MENTIONING,10773
+2026-12-03,criminal,stage,S.T. MINUTES,9446
+2026-12-03,criminal,stage,DISPOSAL,7662
+2026-12-03,criminal,stage,PART HEARD,6131
+2026-12-03,criminal,stage,PROBLEM,3752
+2026-12-03,criminal,stage,JUDGEMENT,3444
+2026-12-03,criminal,stage,ALERTS,2610
+2026-12-03,criminal,stage,LOK-ADALAT,914
+2026-12-03,criminal,stage,ADR,872
+2026-12-03,criminal,stage,ISSUES,627
+2026-12-03,criminal,stage,WITHDRAWAL,241
+2026-12-03,criminal,stage,EVIDENCE,11
+2026-12-03,criminal,stage,RESTORATION,2
+2026-12-03,criminal,filing_year,2026,410485
+2026-12-03,criminal,filing_year,2025,258879
+2026-12-03,criminal,filing_year,2024,187865
+2026-12-03,criminal,filing_year,2023,155691
+2026-12-03,criminal,filing_year,2022,115205
+2026-12-03,criminal,filing_year,2021,63822
+2026-12-03,criminal,filing_year,2020,43064
+2026-12-03,criminal,filing_year,2019,93589
+2026-12-03,criminal,filing_year,2018,84499
+2026-12-03,criminal,filing_year,2017,68049
+2026-12-03,criminal,filing_year,2016,58152
+2026-12-03,criminal,filing_year,2015,48052
+2026-12-03,criminal,filing_year,2014,44837
+2026-12-03,criminal,filing_year,2013,42984
+2026-12-03,criminal,filing_year,2012,36238
+2026-12-03,criminal,filing_year,2011,35578
+2026-12-03,criminal,filing_year,2010,36626
+2026-12-03,criminal,filing_year,2009,35763
+2026-12-03,criminal,filing_year,2008,32511
+2026-12-03,criminal,filing_year,2007,29897
+2026-12-03,criminal,filing_year,2006,24839
+2026-12-03,criminal,filing_year,2005,20142
+2026-12-03,criminal,filing_year,2004,18553
+2026-12-03,criminal,filing_year,2003,15891
+2026-12-03,criminal,filing_year,2002,11884
+2026-12-03,criminal,filing_year,2001,8313
+2026-12-03,criminal,filing_year,2000,6783
+2026-12-03,criminal,filing_year,1999,5678
+2026-12-03,criminal,filing_year,1998,5021
+2026-12-03,criminal,filing_year,1997,3988
+2026-12-03,criminal,filing_year,1996,3131
+2026-12-03,criminal,filing_year,1995,2387
+2026-12-03,criminal,filing_year,1994,1980
+2026-12-03,criminal,filing_year,1993,1973
+2026-12-03,criminal,filing_year,1992,2091
+2026-12-03,criminal,filing_year,1991,1919
+2026-12-03,criminal,filing_year,1990,1919
+2026-12-03,criminal,filing_year,1989,1840
+2026-12-03,criminal,filing_year,1988,1646
+2026-12-03,criminal,filing_year,1987,1700
+2026-12-03,criminal,filing_year,1986,1474
+2026-12-03,criminal,filing_year,1985,1662
+2026-12-03,criminal,filing_year,1984,1408
+2026-12-03,criminal,filing_year,1983,735
+2026-12-03,criminal,filing_year,1982,300
+2026-12-03,criminal,filing_year,1981,80
+2026-12-03,criminal,filing_year,1980,30
+2026-12-03,criminal,filing_year,1979,9
+2026-12-03,criminal,filing_year,1978,6
+2026-12-03,criminal,filing_year,1977,4
+2026-12-03,criminal,filing_year,1975,1
+2026-12-03,criminal,filing_year,1974,5
+2026-12-03,criminal,filing_year,1972,1
+2026-12-03,criminal,filing_year,1969,2
+2026-12-03,criminal,filed,2026,1025036
+2026-12-03,criminal,filed,2025,1108625
+2026-12-03,criminal,filed,2024,1032706
+2026-12-03,criminal,filed,2023,1032273
+2026-12-03,criminal,filed,2022,986594
+2026-12-03,criminal,filed,2021,847630
+2026-12-03,criminal,filed,2020,654253
+2026-12-03,criminal,filed,2019,924449
+2026-12-03,criminal,filed,2018,883102
+2026-12-03,criminal,disposed,2026,894937
+2026-12-03,criminal,disposed,2025,1048700
+2026-12-03,criminal,disposed,2024,954897
+2026-12-03,criminal,disposed,2023,990521
+2026-12-03,criminal,disposed,2022,932019
+2026-12-03,criminal,disposed,2021,726241
+2026-12-03,criminal,disposed,2020,540561
+2026-12-03,criminal,disposed,2019,931784
+2026-12-03,criminal,disposed,2018,781844
