@@ -2294,3 +2294,768 @@ read_on,id,state,district,njdg_code,pending,pending_civil,pending_criminal,older
 2026-12-06,west-bengal/paschim-bardhaman,west-bengal,Paschim Bardhaman,19~16/24,120189,22515,97674,6571
 2026-12-06,west-bengal/jhargram,west-bengal,Jhargram,19~16/25,15673,2953,12720,1545
 2026-12-06,west-bengal/alipurduar,west-bengal,Alipurduar,19~16/26,29021,4048,24973,3721
+2026-12-13,andaman-and-nicobar-islands/port-blair,andaman-and-nicobar-islands,Port Blair,35~28/1,9404,4396,5008,1372
+2026-12-13,andaman-and-nicobar-islands/nicobars,andaman-and-nicobar-islands,Nicobars,35~28/82,0,0,0,0
+2026-12-13,andaman-and-nicobar-islands/north-and-middle-andaman,andaman-and-nicobar-islands,North And Middle Andaman,35~28/83,0,0,0,0
+2026-12-13,andaman-and-nicobar-islands/south-andamans,andaman-and-nicobar-islands,SOUTH ANDAMANS,35~28/84,0,0,0,0
+2026-12-13,andhra-pradesh/ananthapur,andhra-pradesh,Ananthapur,28~2/2,86136,44193,41943,1285
+2026-12-13,andhra-pradesh/chittoor,andhra-pradesh,Chittoor,28~2/3,99320,51265,48055,1968
+2026-12-13,andhra-pradesh/east-godavari,andhra-pradesh,East Godavari,28~2/4,92140,42974,49166,945
+2026-12-13,andhra-pradesh/guntur,andhra-pradesh,Guntur,28~2/5,96645,45296,51349,1232
+2026-12-13,andhra-pradesh/kadapa,andhra-pradesh,Kadapa,28~2/7,54338,26677,27661,578
+2026-12-13,andhra-pradesh/kurnool,andhra-pradesh,Kurnool,28~2/10,90533,40526,50007,986
+2026-12-13,andhra-pradesh/krishna,andhra-pradesh,Krishna,28~2/11,97296,41519,55777,1177
+2026-12-13,andhra-pradesh/nellore,andhra-pradesh,Nellore,28~2/15,49905,21562,28343,683
+2026-12-13,andhra-pradesh/prakasham,andhra-pradesh,Prakasham,28~2/17,60629,31193,29436,1177
+2026-12-13,andhra-pradesh/srikakulam,andhra-pradesh,Srikakulam,28~2/19,30405,12796,17609,267
+2026-12-13,andhra-pradesh/visakapatnam,andhra-pradesh,Visakapatnam,28~2/20,89602,37925,51677,1758
+2026-12-13,andhra-pradesh/vizianagaram,andhra-pradesh,Vizianagaram,28~2/21,28142,14101,14041,265
+2026-12-13,andhra-pradesh/west-godavari,andhra-pradesh,West Godavari,28~2/23,66967,28208,38759,794
+2026-12-13,arunachal-pradesh/lohit,arunachal-pradesh,Lohit,12~36/1,890,139,751,69
+2026-12-13,arunachal-pradesh/upper-subansiri,arunachal-pradesh,Upper Subansiri,12~36/2,549,191,358,10
+2026-12-13,arunachal-pradesh/papum-pare,arunachal-pradesh,Papum Pare,12~36/3,5704,1081,4623,615
+2026-12-13,arunachal-pradesh/west-kameng,arunachal-pradesh,West Kameng,12~36/4,816,156,660,7
+2026-12-13,arunachal-pradesh/upper-siang,arunachal-pradesh,Upper Siang,12~36/5,87,31,56,5
+2026-12-13,arunachal-pradesh/east-siang,arunachal-pradesh,East Siang,12~36/6,3272,1024,2248,288
+2026-12-13,arunachal-pradesh/west-siang,arunachal-pradesh,West Siang,12~36/7,1088,574,514,13
+2026-12-13,arunachal-pradesh/lower-subansiri,arunachal-pradesh,Lower Subansiri,12~36/8,711,238,473,12
+2026-12-13,arunachal-pradesh/tirap,arunachal-pradesh,Tirap,12~36/9,619,38,581,87
+2026-12-13,arunachal-pradesh/lower-dibang-valley,arunachal-pradesh,Lower Dibang Valley,12~36/10,465,108,357,11
+2026-12-13,arunachal-pradesh/leparada,arunachal-pradesh,Leparada,12~36/11,155,61,94,7
+2026-12-13,arunachal-pradesh/tawang,arunachal-pradesh,Tawang,12~36/12,113,35,78,0
+2026-12-13,arunachal-pradesh/east-kameng,arunachal-pradesh,East Kameng,12~36/13,309,92,217,4
+2026-12-13,arunachal-pradesh/anjaw,arunachal-pradesh,Anjaw,12~36/89,57,15,42,0
+2026-12-13,arunachal-pradesh/siang,arunachal-pradesh,Siang,12~36/90,228,79,149,0
+2026-12-13,arunachal-pradesh/keyi-panyor,arunachal-pradesh,Keyi Panyor,12~36/91,0,0,0,0
+2026-12-13,arunachal-pradesh/shi-yomi,arunachal-pradesh,Shi Yomi,12~36/92,0,0,0,0
+2026-12-13,arunachal-pradesh/bichom,arunachal-pradesh,Bichom,12~36/93,0,0,0,0
+2026-12-13,arunachal-pradesh/kra-daadi,arunachal-pradesh,Kra Daadi,12~36/94,152,91,61,0
+2026-12-13,arunachal-pradesh/kamle,arunachal-pradesh,Kamle,12~36/95,0,0,0,0
+2026-12-13,arunachal-pradesh/pakke-kessang,arunachal-pradesh,Pakke Kessang,12~36/96,0,0,0,0
+2026-12-13,arunachal-pradesh/longding,arunachal-pradesh,Longding,12~36/97,149,12,137,4
+2026-12-13,arunachal-pradesh/kurung-kumey,arunachal-pradesh,Kurung Kumey,12~36/98,51,3,48,0
+2026-12-13,arunachal-pradesh/dibang-valley,arunachal-pradesh,Dibang Valley,12~36/99,72,0,72,3
+2026-12-13,arunachal-pradesh/changlang,arunachal-pradesh,Changlang,12~36/100,804,91,713,11
+2026-12-13,arunachal-pradesh/namsai,arunachal-pradesh,Namsai,12~36/101,514,30,484,67
+2026-12-13,arunachal-pradesh/lower-siang,arunachal-pradesh,Lower Siang,12~36/102,0,0,0,0
+2026-12-13,arunachal-pradesh/crime-branch,arunachal-pradesh,Crime Branch,12~36/117,0,0,0,0
+2026-12-13,assam/kamrup-metro,assam,Kamrup Metro,18~6/1,255162,29411,225751,2941
+2026-12-13,assam/tinsukia,assam,Tinsukia,18~6/2,10998,2862,8136,139
+2026-12-13,assam/sivasagar,assam,Sivasagar,18~6/3,4455,1379,3076,19
+2026-12-13,assam/morigaon,assam,Morigaon,18~6/4,11853,3026,8827,48
+2026-12-13,assam/lakhimpur,assam,Lakhimpur,18~6/5,7625,803,6822,47
+2026-12-13,assam/sonitpur,assam,Sonitpur,18~6/6,12212,3280,8932,174
+2026-12-13,assam/dibrugarh,assam,Dibrugarh,18~6/7,11338,4093,7245,191
+2026-12-13,assam/darrang,assam,Darrang,18~6/8,16337,4088,12249,256
+2026-12-13,assam/bongaigaon,assam,Bongaigaon,18~6/9,12820,4232,8588,107
+2026-12-13,assam/nagaon,assam,Nagaon,18~6/10,25499,5720,19779,463
+2026-12-13,assam/jorhat,assam,Jorhat,18~6/11,14668,2502,12166,53
+2026-12-13,assam/sribhumi,assam,Sribhumi,18~6/12,23940,6387,17553,311
+2026-12-13,assam/cachar,assam,Cachar,18~6/13,30042,8694,21348,992
+2026-12-13,assam/nalbari,assam,Nalbari,18~6/15,9125,2222,6903,57
+2026-12-13,assam/dhubri,assam,Dhubri,18~6/16,26358,6017,20341,417
+2026-12-13,assam/dhemaji,assam,Dhemaji,18~6/17,3947,425,3522,6
+2026-12-13,assam/goalpara,assam,Goalpara,18~6/18,13916,3951,9965,222
+2026-12-13,assam/golaghat,assam,Golaghat,18~6/19,6816,1824,4992,52
+2026-12-13,assam/barpeta,assam,Barpeta,18~6/20,23088,5747,17341,281
+2026-12-13,assam/hailakandi,assam,Hailakandi,18~6/21,14082,3381,10701,120
+2026-12-13,assam/kokrajhar,assam,Kokrajhar,18~6/22,5413,1673,3740,10
+2026-12-13,assam/kamrup,assam,Kamrup,18~6/23,26136,7598,18538,575
+2026-12-13,assam/udalguri,assam,Udalguri,18~6/24,2474,681,1793,0
+2026-12-13,assam/chirang,assam,Chirang,18~6/25,3109,999,2110,5
+2026-12-13,assam/karbi-anglong,assam,Karbi Anglong,18~6/26,2106,220,1886,48
+2026-12-13,assam/baksa,assam,Baksa,18~6/27,3566,585,2981,0
+2026-12-13,assam/dima-hasao,assam,Dima Hasao,18~6/28,660,127,533,15
+2026-12-13,assam/charaideo,assam,Charaideo,18~6/29,1760,306,1454,0
+2026-12-13,assam/hojai,assam,Hojai,18~6/30,16256,2312,13944,4
+2026-12-13,assam/south-salmara,assam,South Salmara,18~6/31,4978,1123,3855,11
+2026-12-13,assam/bajali,assam,Bajali,18~6/32,2560,802,1758,12
+2026-12-13,assam/biswanath,assam,Biswanath,18~6/33,5073,991,4082,58
+2026-12-13,assam/majuli,assam,Majuli,18~6/34,526,118,408,0
+2026-12-13,assam/west-karbi-anglong,assam,West Karbi Anglong,18~6/35,1721,31,1690,0
+2026-12-13,bihar/patna,bihar,Patna,10~8/1,461292,47660,413632,98746
+2026-12-13,bihar/kaimur-at-bhabhua,bihar,Kaimur at Bhabhua,10~8/2,57180,15982,41198,7427
+2026-12-13,bihar/samastipur,bihar,Samastipur,10~8/3,122791,23694,99097,29416
+2026-12-13,bihar/saran-at-chapra,bihar,Saran at Chapra,10~8/4,165526,24484,141042,36493
+2026-12-13,bihar/katihar,bihar,Katihar,10~8/5,83616,10243,73373,17204
+2026-12-13,bihar/begusarai,bihar,Begusarai,10~8/6,94180,13190,80990,19702
+2026-12-13,bihar/banka,bihar,Banka,10~8/7,60013,6598,53415,10417
+2026-12-13,bihar/purnea,bihar,Purnea,10~8/9,87919,9035,78884,19644
+2026-12-13,bihar/motihari,bihar,Motihari,10~8/10,176015,23416,152599,46629
+2026-12-13,bihar/munger,bihar,Munger,10~8/11,57309,7321,49988,15001
+2026-12-13,bihar/madhepura,bihar,Madhepura,10~8/12,60756,11983,48773,9962
+2026-12-13,bihar/rohtas-sasaram,bihar,Rohtas Sasaram,10~8/13,111563,22485,89078,21352
+2026-12-13,bihar/khagaria,bihar,Khagaria,10~8/14,54454,4674,49780,10044
+2026-12-13,bihar/jamui,bihar,Jamui,10~8/15,55992,6156,49836,10328
+2026-12-13,bihar/aurangabad,bihar,Aurangabad,10~8/16,71804,9908,61896,10890
+2026-12-13,bihar/darbhanga,bihar,Darbhanga,10~8/17,104042,18871,85171,21674
+2026-12-13,bihar/madhubani,bihar,Madhubani,10~8/18,111611,13843,97768,25653
+2026-12-13,bihar/lakhisarai,bihar,Lakhisarai,10~8/19,37190,3448,33742,7571
+2026-12-13,bihar/sheikhpura,bihar,Sheikhpura,10~8/20,19931,2259,17672,1683
+2026-12-13,bihar/saharsa,bihar,Saharsa,10~8/21,70854,11432,59422,16747
+2026-12-13,bihar/supaul,bihar,Supaul,10~8/22,68034,7737,60297,6469
+2026-12-13,bihar/gopalganj,bihar,Gopalganj,10~8/23,115528,23009,92519,24467
+2026-12-13,bihar/araria,bihar,Araria,10~8/24,78373,8469,69904,14091
+2026-12-13,bihar/kishanganj,bihar,Kishanganj,10~8/25,28582,2505,26077,4255
+2026-12-13,bihar/buxar,bihar,Buxar,10~8/26,67986,16339,51647,14305
+2026-12-13,bihar/nawada,bihar,Nawada,10~8/27,98416,13679,84737,16232
+2026-12-13,bihar/bettiah,bihar,Bettiah,10~8/28,136609,15810,120799,22647
+2026-12-13,bihar/siwan,bihar,Siwan,10~8/29,120985,21958,99027,22376
+2026-12-13,bihar/nalanda,bihar,Nalanda,10~8/30,129846,12499,117347,25468
+2026-12-13,bihar/sitamarhi,bihar,Sitamarhi,10~8/31,90707,12276,78431,12266
+2026-12-13,bihar/bhojpur,bihar,Bhojpur,10~8/33,111190,21829,89361,22632
+2026-12-13,bihar/bhagalpur,bihar,Bhagalpur,10~8/34,139353,20436,118917,24327
+2026-12-13,bihar/gaya,bihar,Gaya,10~8/35,172876,27190,145686,39982
+2026-12-13,bihar/jehanabad,bihar,Jehanabad,10~8/36,41476,5037,36439,3480
+2026-12-13,bihar/sheohar,bihar,Sheohar,10~8/37,14363,1762,12601,747
+2026-12-13,bihar/muzaffarpur,bihar,Muzaffarpur,10~8/38,217125,28190,188935,46110
+2026-12-13,bihar/vaishali,bihar,Vaishali,10~8/39,120337,28999,91338,24984
+2026-12-13,bihar/arwal,bihar,ARWAL,10~8/86,12849,2434,10415,1374
+2026-12-13,chandigarh/chandigarh,chandigarh,Chandigarh,4~27/1,106718,23894,82824,331
+2026-12-13,chhattisgarh/korba,chhattisgarh,Korba,22~18/1,23825,3898,19927,15
+2026-12-13,chhattisgarh/bilaspur,chhattisgarh,Bilaspur,22~18/2,61926,16518,45408,113
+2026-12-13,chhattisgarh/raipur,chhattisgarh,Raipur,22~18/3,117475,14889,102586,314
+2026-12-13,chhattisgarh/surguja-at-ambikapur,chhattisgarh,Surguja at Ambikapur,22~18/4,19058,4029,15029,40
+2026-12-13,chhattisgarh/dhamtari,chhattisgarh,Dhamtari,22~18/5,9694,2982,6712,46
+2026-12-13,chhattisgarh/raigarh,chhattisgarh,Raigarh,22~18/6,33331,5616,27715,36
+2026-12-13,chhattisgarh/durg,chhattisgarh,Durg,22~18/7,39455,7032,32423,79
+2026-12-13,chhattisgarh/kawardha,chhattisgarh,Kawardha,22~18/9,10581,1139,9442,6
+2026-12-13,chhattisgarh/rajnandgaon,chhattisgarh,Rajnandgaon,22~18/10,21752,4140,17612,40
+2026-12-13,chhattisgarh/koriya,chhattisgarh,Koriya,22~18/11,14169,2718,11451,13
+2026-12-13,chhattisgarh/mahasamund,chhattisgarh,Mahasamund,22~18/12,15041,2017,13024,5
+2026-12-13,chhattisgarh/kanker,chhattisgarh,Kanker,22~18/13,5696,1267,4429,60
+2026-12-13,chhattisgarh/bastar,chhattisgarh,Bastar,22~18/15,11378,2358,9020,19
+2026-12-13,chhattisgarh/jashpur,chhattisgarh,Jashpur,22~18/16,5169,1633,3536,10
+2026-12-13,chhattisgarh/dantewada,chhattisgarh,Dantewada,22~18/17,3706,406,3300,0
+2026-12-13,chhattisgarh/janjgir,chhattisgarh,Janjgir,22~18/18,24320,4615,19705,110
+2026-12-13,chhattisgarh/balod,chhattisgarh,Balod,22~18/19,7140,1481,5659,3
+2026-12-13,chhattisgarh/bemetara,chhattisgarh,Bemetara,22~18/20,8070,1466,6604,5
+2026-12-13,chhattisgarh/surajpur,chhattisgarh,Surajpur,22~18/21,14370,3659,10711,36
+2026-12-13,chhattisgarh/kondagaon,chhattisgarh,Kondagaon,22~18/22,3873,1002,2871,1
+2026-12-13,chhattisgarh/balodabazar,chhattisgarh,Balodabazar,22~18/23,20661,2499,18162,16
+2026-12-13,chhattisgarh/mungeli,chhattisgarh,Mungeli,22~18/24,8289,1490,6799,2
+2026-12-13,chhattisgarh/balrampur-ramanujganj,chhattisgarh,Balrampur Ramanujganj,22~18/25,10015,1673,8342,7
+2026-12-13,chhattisgarh/sukma,chhattisgarh,sukma,22~18/80,0,0,0,0
+2026-12-13,chhattisgarh/gaurela-pendra-marwahi,chhattisgarh,Gaurela Pendra Marwahi,22~18/81,0,0,0,0
+2026-12-13,chhattisgarh/bijapur,chhattisgarh,Bijapur,22~18/128,0,0,0,0
+2026-12-13,chhattisgarh/gariyaband,chhattisgarh,Gariyaband,22~18/129,0,0,0,0
+2026-12-13,chhattisgarh/khairagarh-chhuikhadan-gandai,chhattisgarh,Khairagarh Chhuikhadan Gandai,22~18/130,0,0,0,0
+2026-12-13,chhattisgarh/manendragarh-chirmiri-bharatpu,chhattisgarh,Manendragarh Chirmiri Bharatpu,22~18/131,0,0,0,0
+2026-12-13,chhattisgarh/mohla-manpur-ambagarh-chouki,chhattisgarh,Mohla Manpur Ambagarh Chouki,22~18/132,0,0,0,0
+2026-12-13,chhattisgarh/sakti,chhattisgarh,Sakti,22~18/133,0,0,0,0
+2026-12-13,chhattisgarh/sarangarh-bilaigarh,chhattisgarh,Sarangarh Bilaigarh,22~18/134,0,0,0,0
+2026-12-13,delhi/north-east,delhi,North East,7~26/1,36119,6779,29340,843
+2026-12-13,delhi/shahdara,delhi,Shahdara,7~26/2,67377,15297,52080,1819
+2026-12-13,delhi/east,delhi,East,7~26/3,82201,13217,68984,1821
+2026-12-13,delhi/north,delhi,North,7~26/4,109277,22217,87060,3248
+2026-12-13,delhi/north-west,delhi,North West,7~26/5,169257,24164,145093,3889
+2026-12-13,delhi/south-west,delhi,South West,7~26/6,364985,22390,342595,1320
+2026-12-13,delhi/new-delhi,delhi,New Delhi,7~26/7,336435,17751,318684,4225
+2026-12-13,delhi/central,delhi,Central,7~26/8,215517,44800,170717,5844
+2026-12-13,delhi/west,delhi,West,7~26/9,109791,22086,87705,2960
+2026-12-13,delhi/south,delhi,South,7~26/10,116649,14507,102142,983
+2026-12-13,delhi/south-east,delhi,South East,7~26/11,151646,19153,132493,2671
+2026-12-13,goa/north-goa,goa,North Goa,30~30/1,44315,18177,26138,2731
+2026-12-13,goa/south-goa,goa,South Goa,30~30/2,17591,10286,7305,1002
+2026-12-13,gujarat/gandhinagar,gujarat,GANDHINAGAR,24~17/11,39274,12732,26542,1573
+2026-12-13,gujarat/ahmedabad,gujarat,Ahmedabad,24~17/13,636760,63148,573612,20198
+2026-12-13,gujarat/surat,gujarat,SURAT,24~17/14,133315,31398,101917,4120
+2026-12-13,gujarat/mahesana,gujarat,Mahesana,24~17/15,55163,8910,46253,529
+2026-12-13,gujarat/rajkot,gujarat,RAJKOT,24~17/16,101087,20628,80459,1910
+2026-12-13,gujarat/amreli,gujarat,Amreli,24~17/17,15074,4159,10915,293
+2026-12-13,gujarat/anand,gujarat,Anand,24~17/18,29454,11370,18084,994
+2026-12-13,gujarat/banaskanth-at-palanpur,gujarat,Banaskanth at Palanpur,24~17/19,48065,7767,40298,627
+2026-12-13,gujarat/bharuch,gujarat,Bharuch,24~17/20,30923,13014,17909,1047
+2026-12-13,gujarat/bhavnagar,gujarat,Bhavnagar,24~17/21,37703,11287,26416,1921
+2026-12-13,gujarat/dahod,gujarat,Dahod,24~17/22,22005,5498,16507,113
+2026-12-13,gujarat/jamnagar,gujarat,Jamnagar,24~17/23,24521,5836,18685,447
+2026-12-13,gujarat/junagadh,gujarat,Junagadh,24~17/24,19883,5655,14228,421
+2026-12-13,gujarat/kheda-at-nadiad,gujarat,Kheda at Nadiad,24~17/25,29930,11907,18023,453
+2026-12-13,gujarat/kachchh-at-bhuj,gujarat,kachchh at Bhuj,24~17/26,52066,14911,37155,1520
+2026-12-13,gujarat/panchmahal-at-godhra,gujarat,Panchmahal at Godhra,24~17/27,22769,8157,14612,187
+2026-12-13,gujarat/patan,gujarat,Patan,24~17/28,17544,4109,13435,426
+2026-12-13,gujarat/sabarkantha-at-himmatnagar,gujarat,Sabarkantha at Himmatnagar,24~17/29,23266,4525,18741,76
+2026-12-13,gujarat/surendranagar,gujarat,Surendranagar,24~17/30,19738,5871,13867,429
+2026-12-13,gujarat/vadodara,gujarat,Vadodara,24~17/31,90062,27684,62378,2893
+2026-12-13,gujarat/navsari,gujarat,Navsari,24~17/32,13021,4115,8906,580
+2026-12-13,gujarat/narmada,gujarat,Narmada,24~17/33,7729,2498,5231,110
+2026-12-13,gujarat/tapi,gujarat,Tapi,24~17/34,6701,1327,5374,33
+2026-12-13,gujarat/valsad,gujarat,Valsad,24~17/35,31211,6018,25193,485
+2026-12-13,gujarat/porbandar,gujarat,Porbandar,24~17/36,6983,1887,5096,85
+2026-12-13,gujarat/gir-somnath-at-veraval,gujarat,Gir Somnath at Veraval,24~17/37,13670,3773,9897,307
+2026-12-13,gujarat/aravalli-at-modasa,gujarat,Aravalli at Modasa,24~17/38,11363,1800,9563,163
+2026-12-13,gujarat/morbi,gujarat,MORBI,24~17/39,24114,5052,19062,314
+2026-12-13,gujarat/devbhumi-dwarka-at-khambhaliya,gujarat,Devbhumi Dwarka at Khambhaliya,24~17/40,7389,2115,5274,215
+2026-12-13,gujarat/chhota-udepur,gujarat,Chhota Udepur,24~17/41,7552,2421,5131,41
+2026-12-13,gujarat/mahisagar-at-lunawada,gujarat,Mahisagar at Lunawada,24~17/42,7042,2089,4953,31
+2026-12-13,gujarat/botad,gujarat,BOTAD,24~17/43,7526,2712,4814,44
+2026-12-13,gujarat/dangs,gujarat,Dangs,24~17/87,0,0,0,0
+2026-12-13,gujarat/vav-tharad,gujarat,VAV THARAD,24~17/125,0,0,0,0
+2026-12-13,haryana/karnal,haryana,Karnal,6~14/1,99461,25995,73466,144
+2026-12-13,haryana/sirsa,haryana,Sirsa,6~14/2,54757,16241,38516,188
+2026-12-13,haryana/ambala,haryana,Ambala,6~14/3,63379,19802,43577,70
+2026-12-13,haryana/bhiwani,haryana,Bhiwani,6~14/4,48748,19883,28865,46
+2026-12-13,haryana/faridabad,haryana,Faridabad,6~14/5,170177,32702,137475,268
+2026-12-13,haryana/gurugram,haryana,Gurugram,6~14/6,295990,46040,249950,2009
+2026-12-13,haryana/hisar,haryana,Hisar,6~14/7,83162,25335,57827,85
+2026-12-13,haryana/jhajjar,haryana,Jhajjar,6~14/8,46169,16503,29666,50
+2026-12-13,haryana/jind,haryana,Jind,6~14/9,41927,14787,27140,31
+2026-12-13,haryana/kurukshetra,haryana,Kurukshetra,6~14/10,45326,17507,27819,143
+2026-12-13,haryana/narnaul,haryana,Narnaul,6~14/11,49502,22986,26516,77
+2026-12-13,haryana/rohtak,haryana,Rohtak,6~14/12,57340,14869,42471,65
+2026-12-13,haryana/sonepat,haryana,Sonepat,6~14/13,62841,22983,39858,122
+2026-12-13,haryana/panchkula,haryana,Panchkula,6~14/14,33518,11132,22386,224
+2026-12-13,haryana/fatehabad,haryana,Fatehabad,6~14/15,29899,9883,20016,35
+2026-12-13,haryana/kaithal,haryana,Kaithal,6~14/16,39638,16181,23457,84
+2026-12-13,haryana/rewari,haryana,Rewari,6~14/17,56938,22430,34508,99
+2026-12-13,haryana/panipat,haryana,Panipat,6~14/18,55322,16500,38822,113
+2026-12-13,haryana/nuh,haryana,Nuh,6~14/19,39730,14020,25710,57
+2026-12-13,haryana/yamunanagar,haryana,Yamunanagar,6~14/20,63012,26197,36815,103
+2026-12-13,haryana/palwal,haryana,Palwal,6~14/23,50566,19065,31501,123
+2026-12-13,haryana/charkhi-dadri,haryana,Charkhi Dadri,6~14/88,22573,9826,12747,13
+2026-12-13,himachal-pradesh/hamirpur,himachal-pradesh,Hamirpur,2~5/1,46710,18243,28467,199
+2026-12-13,himachal-pradesh/kangra,himachal-pradesh,Kangra,2~5/2,78771,38799,39972,1681
+2026-12-13,himachal-pradesh/sirmaur,himachal-pradesh,Sirmaur,2~5/3,37310,10522,26788,203
+2026-12-13,himachal-pradesh/una,himachal-pradesh,Una,2~5/4,39880,17501,22379,896
+2026-12-13,himachal-pradesh/solan,himachal-pradesh,Solan,2~5/5,71743,18531,53212,737
+2026-12-13,himachal-pradesh/mandi,himachal-pradesh,Mandi,2~5/6,61987,22108,39879,343
+2026-12-13,himachal-pradesh/bilaspur,himachal-pradesh,Bilaspur,2~5/7,36033,12352,23681,637
+2026-12-13,himachal-pradesh/chamba,himachal-pradesh,Chamba,2~5/8,17044,5896,11148,237
+2026-12-13,himachal-pradesh/kinnaur,himachal-pradesh,Kinnaur,2~5/9,23312,4731,18581,89
+2026-12-13,himachal-pradesh/kullu,himachal-pradesh,Kullu,2~5/10,38386,8980,29406,439
+2026-12-13,himachal-pradesh/shimla,himachal-pradesh,Shimla,2~5/11,67899,20538,47361,887
+2026-12-13,himachal-pradesh/lahaul-and-spiti,himachal-pradesh,Lahaul And Spiti,2~5/103,0,0,0,0
+2026-12-13,jammu-and-kashmir/kathua,jammu-and-kashmir,Kathua,1~12/1,14690,5506,9184,310
+2026-12-13,jammu-and-kashmir/udhampur,jammu-and-kashmir,Udhampur,1~12/2,14099,5760,8339,227
+2026-12-13,jammu-and-kashmir/baramulla,jammu-and-kashmir,Baramulla,1~12/3,26912,7495,19417,1347
+2026-12-13,jammu-and-kashmir/anantnag,jammu-and-kashmir,Anantnag,1~12/4,29432,11503,17929,1196
+2026-12-13,jammu-and-kashmir/srinagar,jammu-and-kashmir,Srinagar,1~12/5,68072,16479,51593,2361
+2026-12-13,jammu-and-kashmir/pulwama,jammu-and-kashmir,Pulwama,1~12/6,15536,4384,11152,295
+2026-12-13,jammu-and-kashmir/ganderbal,jammu-and-kashmir,Ganderbal,1~12/7,8476,2787,5689,260
+2026-12-13,jammu-and-kashmir/budgam,jammu-and-kashmir,Budgam,1~12/8,17448,5965,11483,428
+2026-12-13,jammu-and-kashmir/reasi,jammu-and-kashmir,Reasi,1~12/9,7386,2178,5208,193
+2026-12-13,jammu-and-kashmir/shopian,jammu-and-kashmir,Shopian,1~12/10,8442,2255,6187,672
+2026-12-13,jammu-and-kashmir/kupwara,jammu-and-kashmir,Kupwara,1~12/11,18779,5123,13656,1476
+2026-12-13,jammu-and-kashmir/poonch,jammu-and-kashmir,Poonch,1~12/12,7630,2337,5293,89
+2026-12-13,jammu-and-kashmir/rajouri,jammu-and-kashmir,Rajouri,1~12/13,13431,4425,9006,401
+2026-12-13,jammu-and-kashmir/ramban,jammu-and-kashmir,Ramban,1~12/14,8433,3575,4858,98
+2026-12-13,jammu-and-kashmir/doda,jammu-and-kashmir,Doda,1~12/15,9068,3617,5451,151
+2026-12-13,jammu-and-kashmir/bandipora,jammu-and-kashmir,Bandipora,1~12/18,7651,1802,5849,349
+2026-12-13,jammu-and-kashmir/jammu,jammu-and-kashmir,Jammu,1~12/19,77567,33109,44458,5268
+2026-12-13,jammu-and-kashmir/kulgam,jammu-and-kashmir,Kulgam,1~12/20,13886,5036,8850,513
+2026-12-13,jammu-and-kashmir/samba,jammu-and-kashmir,Samba,1~12/21,8626,3186,5440,379
+2026-12-13,jammu-and-kashmir/kishtwar,jammu-and-kashmir,Kishtwar,1~12/22,4279,1819,2460,138
+2026-12-13,jharkhand/bokaro,jharkhand,Bokaro,20~7/1,29429,5003,24426,641
+2026-12-13,jharkhand/dumka,jharkhand,Dumka,20~7/2,13956,2870,11086,1084
+2026-12-13,jharkhand/koderma,jharkhand,Koderma,20~7/3,17651,3352,14299,578
+2026-12-13,jharkhand/west-singhbhum-at-chaibasa,jharkhand,West Singhbhum at Chaibasa,20~7/4,7027,617,6410,195
+2026-12-13,jharkhand/gumla,jharkhand,Gumla,20~7/5,8879,1797,7082,433
+2026-12-13,jharkhand/godda,jharkhand,Godda,20~7/6,17048,1370,15678,1430
+2026-12-13,jharkhand/hazaribagh,jharkhand,Hazaribagh,20~7/7,45886,7236,38650,3254
+2026-12-13,jharkhand/lohardaga,jharkhand,Lohardaga,20~7/8,6619,1887,4732,119
+2026-12-13,jharkhand/dhanbad,jharkhand,Dhanbad,20~7/9,63083,15024,48059,4139
+2026-12-13,jharkhand/giridih,jharkhand,Giridih,20~7/10,47835,8517,39318,5375
+2026-12-13,jharkhand/east-singhbhum-at-jamshedpur,jharkhand,East Singhbhum at Jamshedpur,20~7/11,49949,6274,43675,3468
+2026-12-13,jharkhand/jamtara,jharkhand,Jamtara,20~7/12,6557,1017,5540,69
+2026-12-13,jharkhand/chatra,jharkhand,Chatra,20~7/13,24846,3107,21739,975
+2026-12-13,jharkhand/pakur,jharkhand,Pakur,20~7/14,5259,727,4532,162
+2026-12-13,jharkhand/seraikella,jharkhand,Seraikella,20~7/15,7876,1253,6623,508
+2026-12-13,jharkhand/deoghar,jharkhand,Deoghar,20~7/16,27008,4444,22564,935
+2026-12-13,jharkhand/daltonganj,jharkhand,Daltonganj,20~7/17,34400,7123,27277,1597
+2026-12-13,jharkhand/simdega,jharkhand,Simdega,20~7/18,4041,358,3683,27
+2026-12-13,jharkhand/latehar,jharkhand,Latehar,20~7/19,12631,2643,9988,281
+2026-12-13,jharkhand/garhwa,jharkhand,Garhwa,20~7/20,28435,4616,23819,2184
+2026-12-13,jharkhand/sahibganj,jharkhand,Sahibganj,20~7/21,19461,2059,17402,419
+2026-12-13,jharkhand/ranchi,jharkhand,Ranchi,20~7/22,83357,17250,66107,4396
+2026-12-13,jharkhand/ramgarh,jharkhand,RAMGARH,20~7/23,16054,2629,13425,1492
+2026-12-13,jharkhand/khunti,jharkhand,KHUNTI,20~7/24,5556,819,4737,55
+2026-12-13,karnataka/belagavi,karnataka,BELAGAVI,29~3/1,161758,83455,78303,3911
+2026-12-13,karnataka/bagalkot,karnataka,BAGALKOT,29~3/2,62338,37352,24986,1021
+2026-12-13,karnataka/vijayapura,karnataka,VIJAYAPURA,29~3/3,71320,42482,28838,1078
+2026-12-13,karnataka/kalaburagi,karnataka,KALABURAGI,29~3/4,58833,25040,33793,790
+2026-12-13,karnataka/bidar,karnataka,BIDAR,29~3/5,33192,15004,18188,475
+2026-12-13,karnataka/raichur,karnataka,RAICHUR,29~3/6,36364,18642,17722,422
+2026-12-13,karnataka/koppal,karnataka,KOPPAL,29~3/7,35951,16194,19757,189
+2026-12-13,karnataka/gadag,karnataka,GADAG,29~3/8,21648,12064,9584,177
+2026-12-13,karnataka/dharwad,karnataka,DHARWAD,29~3/9,56171,25879,30292,923
+2026-12-13,karnataka/uttara-kannada,karnataka,UTTARA KANNADA,29~3/10,43344,19174,24170,738
+2026-12-13,karnataka/haveri,karnataka,HAVERI,29~3/11,48023,26225,21798,839
+2026-12-13,karnataka/ballari,karnataka,BALLARI,29~3/12,34783,16387,18396,662
+2026-12-13,karnataka/chitradurga,karnataka,CHITRADURGA,29~3/13,52774,29559,23215,394
+2026-12-13,karnataka/davangere,karnataka,DAVANGERE,29~3/14,44026,23033,20993,637
+2026-12-13,karnataka/shivamogga,karnataka,SHIVAMOGGA,29~3/15,52772,24838,27934,497
+2026-12-13,karnataka/udupi,karnataka,UDUPI,29~3/16,36029,16246,19783,688
+2026-12-13,karnataka/chikkamagaluru,karnataka,CHIKKAMAGALURU,29~3/17,40674,21163,19511,389
+2026-12-13,karnataka/tumakuru,karnataka,TUMAKURU,29~3/18,107786,66912,40874,3250
+2026-12-13,karnataka/kolar,karnataka,KOLAR,29~3/19,58030,33265,24765,1481
+2026-12-13,karnataka/bengaluru,karnataka,BENGALURU,29~3/20,490795,103025,387770,17566
+2026-12-13,karnataka/bengaluru-rural,karnataka,BENGALURU RURAL,29~3/21,176526,100108,76418,18702
+2026-12-13,karnataka/mandya,karnataka,MANDYA,29~3/22,86229,43338,42891,3142
+2026-12-13,karnataka/hassan,karnataka,HASSAN,29~3/23,94471,47989,46482,1996
+2026-12-13,karnataka/dakshina-kannada,karnataka,DAKSHINA KANNADA,29~3/24,56370,21417,34953,1167
+2026-12-13,karnataka/kodagu,karnataka,KODAGU,29~3/25,16531,6086,10445,210
+2026-12-13,karnataka/mysuru,karnataka,MYSURU,29~3/26,129637,65830,63807,4256
+2026-12-13,karnataka/chamrajnagar,karnataka,CHAMRAJNAGAR,29~3/27,26299,14030,12269,395
+2026-12-13,karnataka/ramanagara,karnataka,RAMANAGARA,29~3/28,58164,32883,25281,2336
+2026-12-13,karnataka/chikkaballapur,karnataka,CHIKKABALLAPUR,29~3/29,51902,29043,22859,1991
+2026-12-13,karnataka/yadgir,karnataka,YADGIR,29~3/30,20214,9425,10789,101
+2026-12-13,karnataka/vijayanagar,karnataka,VIJAYANAGAR,29~3/31,29901,14416,15485,397
+2026-12-13,kerala/kasaragod,kerala,Kasaragod,32~4/1,24491,7045,17446,199
+2026-12-13,kerala/ernakulam,kerala,Ernakulam,32~4/2,266137,63600,202537,4445
+2026-12-13,kerala/kannur,kerala,Kannur,32~4/3,75765,33762,42003,810
+2026-12-13,kerala/thrissur,kerala,Thrissur,32~4/4,207516,76250,131266,3510
+2026-12-13,kerala/kozhikode,kerala,Kozhikode,32~4/5,106285,38389,67896,775
+2026-12-13,kerala/alappuzha,kerala,Alappuzha,32~4/6,86825,36064,50761,821
+2026-12-13,kerala/idukki,kerala,Idukki,32~4/7,48508,12285,36223,370
+2026-12-13,kerala/palakkad,kerala,Palakkad,32~4/8,108096,43357,64739,1302
+2026-12-13,kerala/thiruvananthapuram,kerala,Thiruvananthapuram,32~4/9,333529,84538,248991,11640
+2026-12-13,kerala/kottayam,kerala,Kottayam,32~4/10,65246,27587,37659,553
+2026-12-13,kerala/malappuram,kerala,Malappuram,32~4/11,103881,31126,72755,950
+2026-12-13,kerala/pathanamthitta,kerala,Pathanamthitta,32~4/12,65819,20102,45717,1694
+2026-12-13,kerala/kollam,kerala,Kollam,32~4/15,166219,41061,125158,4045
+2026-12-13,kerala/wayanad,kerala,Wayanad,32~4/16,27500,6586,20914,182
+2026-12-13,ladakh/kargil,ladakh,Kargil,37~33/1,868,415,453,4
+2026-12-13,ladakh/leh,ladakh,Leh,37~33/2,946,409,537,5
+2026-12-13,lakshadweep/lakshadweep,lakshadweep,Lakshadweep,31~37/1,567,140,427,19
+2026-12-13,madhya-pradesh/jabalpur,madhya-pradesh,Jabalpur,23~23/1,148893,44449,104444,2232
+2026-12-13,madhya-pradesh/narsinghpur,madhya-pradesh,Narsinghpur,23~23/2,22313,2600,19713,59
+2026-12-13,madhya-pradesh/hoshangabad,madhya-pradesh,Hoshangabad,23~23/3,32597,4458,28139,149
+2026-12-13,madhya-pradesh/harda,madhya-pradesh,Harda,23~23/4,13284,1931,11353,47
+2026-12-13,madhya-pradesh/umaria,madhya-pradesh,Umaria,23~23/5,11402,2206,9196,78
+2026-12-13,madhya-pradesh/dindori,madhya-pradesh,Dindori,23~23/6,12484,1943,10541,17
+2026-12-13,madhya-pradesh/panna,madhya-pradesh,Panna,23~23/7,20583,2922,17661,76
+2026-12-13,madhya-pradesh/alirajpur,madhya-pradesh,Alirajpur,23~23/8,9186,1305,7881,3
+2026-12-13,madhya-pradesh/jhabua,madhya-pradesh,Jhabua,23~23/9,19881,3914,15967,13
+2026-12-13,madhya-pradesh/khandwa,madhya-pradesh,Khandwa,23~23/10,22293,3447,18846,77
+2026-12-13,madhya-pradesh/shahdol,madhya-pradesh,Shahdol,23~23/11,31896,7529,24367,330
+2026-12-13,madhya-pradesh/sheopur,madhya-pradesh,Sheopur,23~23/12,10899,1531,9368,7
+2026-12-13,madhya-pradesh/datia,madhya-pradesh,Datia,23~23/13,19431,3545,15886,28
+2026-12-13,madhya-pradesh/rajgarh,madhya-pradesh,Rajgarh,23~23/14,41490,4510,36980,36
+2026-12-13,madhya-pradesh/morena,madhya-pradesh,Morena,23~23/15,48630,6538,42092,176
+2026-12-13,madhya-pradesh/mandleshwar,madhya-pradesh,Mandleshwar,23~23/16,27302,4772,22530,35
+2026-12-13,madhya-pradesh/neemuch,madhya-pradesh,Neemuch,23~23/17,24080,4644,19436,108
+2026-12-13,madhya-pradesh/barwani,madhya-pradesh,Barwani,23~23/18,16747,2545,14202,38
+2026-12-13,madhya-pradesh/shajapur,madhya-pradesh,Shajapur,23~23/19,23781,4244,19537,100
+2026-12-13,madhya-pradesh/chhindwara,madhya-pradesh,Chhindwara,23~23/20,41500,10933,30567,102
+2026-12-13,madhya-pradesh/sidhi,madhya-pradesh,Sidhi,23~23/21,38674,10495,28179,404
+2026-12-13,madhya-pradesh/anuppur,madhya-pradesh,Anuppur,23~23/22,14537,3313,11224,36
+2026-12-13,madhya-pradesh/shivpuri,madhya-pradesh,Shivpuri,23~23/23,37839,4324,33515,60
+2026-12-13,madhya-pradesh/raisen,madhya-pradesh,Raisen,23~23/24,26250,2910,23340,100
+2026-12-13,madhya-pradesh/sehore,madhya-pradesh,Sehore,23~23/25,27731,4944,22787,85
+2026-12-13,madhya-pradesh/balaghat,madhya-pradesh,Balaghat,23~23/26,28195,6361,21834,103
+2026-12-13,madhya-pradesh/damoh,madhya-pradesh,Damoh,23~23/27,23159,3309,19850,15
+2026-12-13,madhya-pradesh/vidisha,madhya-pradesh,Vidisha,23~23/28,35766,6282,29484,66
+2026-12-13,madhya-pradesh/bhind,madhya-pradesh,Bhind,23~23/29,37123,9103,28020,184
+2026-12-13,madhya-pradesh/guna,madhya-pradesh,Guna,23~23/30,35071,5032,30039,92
+2026-12-13,madhya-pradesh/singrauli,madhya-pradesh,Singrauli,23~23/31,47080,8419,38661,819
+2026-12-13,madhya-pradesh/satna,madhya-pradesh,Satna,23~23/32,72548,19302,53246,828
+2026-12-13,madhya-pradesh/seoni,madhya-pradesh,Seoni,23~23/33,27782,7979,19803,137
+2026-12-13,madhya-pradesh/katni,madhya-pradesh,Katni,23~23/34,42429,8212,34217,106
+2026-12-13,madhya-pradesh/mandsaur,madhya-pradesh,Mandsaur,23~23/35,43792,9169,34623,120
+2026-12-13,madhya-pradesh/tikamgarh,madhya-pradesh,Tikamgarh,23~23/36,32259,5350,26909,24
+2026-12-13,madhya-pradesh/betul,madhya-pradesh,Betul,23~23/37,27084,7132,19952,41
+2026-12-13,madhya-pradesh/dhar,madhya-pradesh,Dhar,23~23/38,49889,10879,39010,68
+2026-12-13,madhya-pradesh/chhatarpur,madhya-pradesh,Chhatarpur,23~23/39,46163,8040,38123,56
+2026-12-13,madhya-pradesh/dewas,madhya-pradesh,Dewas,23~23/40,42259,5807,36452,64
+2026-12-13,madhya-pradesh/mandla,madhya-pradesh,Mandla,23~23/41,15866,4594,11272,60
+2026-12-13,madhya-pradesh/ratlam,madhya-pradesh,Ratlam,23~23/42,48115,7549,40566,78
+2026-12-13,madhya-pradesh/sagar,madhya-pradesh,Sagar,23~23/43,74821,11178,63643,261
+2026-12-13,madhya-pradesh/gwalior,madhya-pradesh,Gwalior,23~23/44,94110,23606,70504,1024
+2026-12-13,madhya-pradesh/ujjain,madhya-pradesh,Ujjain,23~23/45,74075,13023,61052,445
+2026-12-13,madhya-pradesh/rewa,madhya-pradesh,Rewa,23~23/46,102790,29862,72928,2924
+2026-12-13,madhya-pradesh/indore,madhya-pradesh,Indore,23~23/47,252358,48010,204348,11103
+2026-12-13,madhya-pradesh/ashoknagr,madhya-pradesh,Ashoknagr,23~23/48,17543,2936,14607,35
+2026-12-13,madhya-pradesh/burhanpur,madhya-pradesh,Burhanpur,23~23/49,11738,2150,9588,32
+2026-12-13,madhya-pradesh/bhopal,madhya-pradesh,Bhopal,23~23/50,151073,28743,122330,1022
+2026-12-13,madhya-pradesh/agar-malwa,madhya-pradesh,Agar Malwa,23~23/51,15344,2690,12654,74
+2026-12-13,maharashtra/nandurbar,maharashtra,Nandurbar,27~1/1,34270,8676,25594,606
+2026-12-13,maharashtra/dhule,maharashtra,Dhule,27~1/2,55544,19884,35660,1533
+2026-12-13,maharashtra/jalgaon,maharashtra,Jalgaon,27~1/3,143889,46766,97123,7459
+2026-12-13,maharashtra/buldhana,maharashtra,Buldhana,27~1/4,121290,27873,93417,5244
+2026-12-13,maharashtra/akola,maharashtra,Akola,27~1/5,111173,24496,86677,4152
+2026-12-13,maharashtra/amravati,maharashtra,Amravati,27~1/7,163155,38463,124692,3404
+2026-12-13,maharashtra/wardha,maharashtra,Wardha,27~1/8,89760,14938,74822,824
+2026-12-13,maharashtra/nagpur,maharashtra,Nagpur,27~1/9,323844,79701,244143,25686
+2026-12-13,maharashtra/bhandara,maharashtra,Bhandara,27~1/10,40777,9479,31298,254
+2026-12-13,maharashtra/gondia,maharashtra,Gondia,27~1/11,35960,9763,26197,393
+2026-12-13,maharashtra/gadchiroli,maharashtra,Gadchiroli,27~1/12,23708,4496,19212,148
+2026-12-13,maharashtra/chandrapur,maharashtra,Chandrapur,27~1/13,109180,22297,86883,4544
+2026-12-13,maharashtra/yavatmal,maharashtra,Yavatmal,27~1/14,139234,27420,111814,6008
+2026-12-13,maharashtra/nanded,maharashtra,Nanded,27~1/15,132194,44611,87583,7164
+2026-12-13,maharashtra/hingoli,maharashtra,Hingoli,27~1/16,48208,15244,32964,1061
+2026-12-13,maharashtra/parbhani,maharashtra,Parbhani,27~1/17,84103,23365,60738,1387
+2026-12-13,maharashtra/jalna,maharashtra,Jalna,27~1/18,97058,30794,66264,4217
+2026-12-13,maharashtra/aurangabad,maharashtra,Aurangabad,27~1/19,280878,77345,203533,11986
+2026-12-13,maharashtra/nashik,maharashtra,Nashik,27~1/20,261901,89352,172549,19152
+2026-12-13,maharashtra/thane,maharashtra,Thane,27~1/21,546515,112870,433645,50098
+2026-12-13,maharashtra/mumbai-suburban,maharashtra,Mumbai (Suburban),27~1/22,0,0,0,0
+2026-12-13,maharashtra/mumbai-cmm-courts,maharashtra,Mumbai CMM Courts,27~1/23,681941,0,681941,104062
+2026-12-13,maharashtra/raigad,maharashtra,Raigad,27~1/24,115661,47839,67822,13186
+2026-12-13,maharashtra/pune,maharashtra,Pune,27~1/25,901995,196665,705330,76193
+2026-12-13,maharashtra/ahmednagar,maharashtra,Ahmednagar,27~1/26,260525,91290,169235,12571
+2026-12-13,maharashtra/beed,maharashtra,Beed,27~1/27,137511,53052,84459,6824
+2026-12-13,maharashtra/latur,maharashtra,Latur,27~1/28,114361,50113,64248,6653
+2026-12-13,maharashtra/osmanabad,maharashtra,Osmanabad,27~1/29,98254,46704,51550,5476
+2026-12-13,maharashtra/solapur,maharashtra,Solapur,27~1/30,261536,96989,164547,18391
+2026-12-13,maharashtra/satara,maharashtra,Satara,27~1/31,135757,56393,79364,8790
+2026-12-13,maharashtra/ratnagiri,maharashtra,Ratnagiri,27~1/32,33077,14766,18311,1104
+2026-12-13,maharashtra/sindhudurg,maharashtra,Sindhudurg,27~1/33,22278,11390,10888,1480
+2026-12-13,maharashtra/kolhapur,maharashtra,Kolhapur,27~1/34,182899,63333,119566,10650
+2026-12-13,maharashtra/sangli,maharashtra,Sangli,27~1/35,125862,52199,73663,5847
+2026-12-13,maharashtra/washim,maharashtra,Washim,27~1/36,52627,12310,40317,2034
+2026-12-13,maharashtra/mumbai-city-civil-court,maharashtra,Mumbai City Civil Court,27~1/37,157656,102668,54988,13172
+2026-12-13,maharashtra/mumbai-small-causes-court,maharashtra,Mumbai Small Causes Court,27~1/38,27291,27291,0,6501
+2026-12-13,maharashtra/mumbai-motor-accident-claims-t,maharashtra,Mumbai Motor Accident Claims T,27~1/39,6760,6760,0,11
+2026-12-13,maharashtra/maharashtra-industrial-and-lab,maharashtra,Maharashtra Industrial and Lab,27~1/40,57992,57918,74,2339
+2026-12-13,maharashtra/mah-state-cooperative-appellat,maharashtra,Mah State Cooperative Appellat,27~1/41,21832,21832,0,1931
+2026-12-13,maharashtra/maharashtra-family-courts,maharashtra,Maharashtra Family Courts,27~1/42,67599,50613,16986,159
+2026-12-13,maharashtra/maharashtra-school-tribunals,maharashtra,Maharashtra School Tribunals,27~1/43,1050,1050,0,94
+2026-12-13,maharashtra/palghar,maharashtra,PALGHAR,27~1/118,0,0,0,0
+2026-12-13,manipur/imphal-east,manipur,Imphal East,14~25/1,3473,2237,1236,81
+2026-12-13,manipur/imphal-west,manipur,Imphal West,14~25/2,7238,5021,2217,371
+2026-12-13,manipur/bishnupur,manipur,Bishnupur,14~25/3,1269,752,517,95
+2026-12-13,manipur/thoubal,manipur,Thoubal,14~25/4,1739,849,890,38
+2026-12-13,manipur/senapati,manipur,Senapati,14~25/5,465,134,331,8
+2026-12-13,manipur/churachandpur,manipur,Churachandpur,14~25/6,430,187,243,12
+2026-12-13,manipur/ukhrul,manipur,Ukhrul,14~25/7,195,122,73,7
+2026-12-13,manipur/chandel,manipur,Chandel,14~25/8,200,67,133,6
+2026-12-13,manipur/tamenglong,manipur,Tamenglong,14~25/9,164,142,22,12
+2026-12-13,meghalaya/east-khasi-hills,meghalaya,East Khasi Hills,17~21/1,6198,2143,4055,756
+2026-12-13,meghalaya/west-garo-hills,meghalaya,West Garo Hills,17~21/2,1596,224,1372,43
+2026-12-13,meghalaya/west-jaintia-hills,meghalaya,West Jaintia Hills,17~21/3,815,117,698,94
+2026-12-13,meghalaya/east-garo-hills,meghalaya,East Garo Hills,17~21/4,746,178,568,33
+2026-12-13,meghalaya/ri-bhoi,meghalaya,Ri Bhoi,17~21/5,2134,538,1596,211
+2026-12-13,meghalaya/south-west-khasi-hills,meghalaya,South West Khasi Hills,17~21/6,105,10,95,2
+2026-12-13,meghalaya/west-khasi-hills,meghalaya,West Khasi Hills,17~21/7,301,29,272,3
+2026-12-13,meghalaya/south-west-garo-hills,meghalaya,South West Garo Hills,17~21/8,331,51,280,0
+2026-12-13,meghalaya/khadc-court,meghalaya,KHADC Court,17~21/9,5336,1497,3839,564
+2026-12-13,meghalaya/north-garo-hills,meghalaya,North Garo Hills,17~21/10,402,62,340,30
+2026-12-13,meghalaya/east-jaintia-hills,meghalaya,East Jaintia Hills,17~21/11,1013,81,932,116
+2026-12-13,meghalaya/south-garo-hills,meghalaya,South Garo Hills,17~21/12,240,9,231,2
+2026-12-13,meghalaya/eastern-west-khasi-hills,meghalaya,Eastern West Khasi Hills,17~21/13,33,0,33,0
+2026-12-13,meghalaya/jhadc-court,meghalaya,JHADC Court,17~21/114,1228,595,633,157
+2026-12-13,meghalaya/ghadc-court,meghalaya,GHADC Court,17~21/135,203,70,133,28
+2026-12-13,mizoram/aizawl,mizoram,Aizawl,15~19/1,6008,3495,2513,21
+2026-12-13,mizoram/lunglei,mizoram,Lunglei,15~19/2,1036,543,493,1
+2026-12-13,mizoram/kolasib,mizoram,KOLASIB,15~19/3,0,0,0,0
+2026-12-13,mizoram/champhai,mizoram,Champhai,15~19/4,3332,610,2722,0
+2026-12-13,mizoram/mamit,mizoram,MAMIT,15~19/119,0,0,0,0
+2026-12-13,mizoram/serchhip,mizoram,SERCHHIP,15~19/120,0,0,0,0
+2026-12-13,mizoram/saiha,mizoram,SAIHA,15~19/121,0,0,0,0
+2026-12-13,mizoram/lawngtlai,mizoram,LAWNGTLAI,15~19/122,0,0,0,0
+2026-12-13,mizoram/saitual,mizoram,SAITUAL,15~19/123,0,0,0,0
+2026-12-13,mizoram/hnahthial,mizoram,HNAHTHIAL,15~19/126,0,0,0,0
+2026-12-13,mizoram/khawzawl,mizoram,KHAWZAWL,15~19/127,0,0,0,0
+2026-12-13,nagaland/dimapur,nagaland,Dimapur,13~34/1,2126,456,1670,183
+2026-12-13,nagaland/kohima,nagaland,Kohima,13~34/2,652,153,499,17
+2026-12-13,nagaland/mokokchung,nagaland,Mokokchung,13~34/3,277,166,111,1
+2026-12-13,nagaland/wokha,nagaland,Wokha,13~34/4,182,28,154,21
+2026-12-13,nagaland/zunheboto,nagaland,Zunheboto,13~34/5,53,10,43,2
+2026-12-13,nagaland/phek,nagaland,Phek,13~34/6,33,6,27,0
+2026-12-13,nagaland/mon,nagaland,Mon,13~34/7,97,2,95,0
+2026-12-13,nagaland/longleng,nagaland,Longleng,13~34/8,54,2,52,0
+2026-12-13,nagaland/tuensang,nagaland,Tuensang,13~34/9,96,29,67,2
+2026-12-13,nagaland/peren,nagaland,Peren,13~34/11,82,3,79,1
+2026-12-13,nagaland/kiphire,nagaland,Kiphire,13~34/12,29,8,21,0
+2026-12-13,odisha/cuttack,odisha,Cuttack,21~11/1,170158,30520,139638,17282
+2026-12-13,odisha/kendrapada,odisha,Kendrapada,21~11/2,63586,14080,49506,10205
+2026-12-13,odisha/nuapada,odisha,Nuapada,21~11/3,21035,1788,19247,936
+2026-12-13,odisha/ganjam,odisha,Ganjam,21~11/4,108711,8927,99784,8648
+2026-12-13,odisha/balasore,odisha,Balasore,21~11/5,134254,35592,98662,20458
+2026-12-13,odisha/koraput,odisha,Koraput,21~11/6,41077,4072,37005,2382
+2026-12-13,odisha/dhenkanal,odisha,Dhenkanal,21~11/7,58324,7153,51171,2939
+2026-12-13,odisha/khurda,odisha,Khurda,21~11/8,219813,34688,185125,61196
+2026-12-13,odisha/gajapati,odisha,Gajapati,21~11/9,6954,416,6538,41
+2026-12-13,odisha/kalahandi,odisha,Kalahandi,21~11/10,39123,3879,35244,1961
+2026-12-13,odisha/sambalpur,odisha,Sambalpur,21~11/11,90122,4491,85631,14696
+2026-12-13,odisha/jharsuguda,odisha,Jharsuguda,21~11/12,50665,2615,48050,8064
+2026-12-13,odisha/keonjhar,odisha,Keonjhar,21~11/13,64250,7725,56525,9201
+2026-12-13,odisha/jagatsinghpur,odisha,Jagatsinghpur,21~11/14,37088,9006,28082,3255
+2026-12-13,odisha/puri,odisha,Puri,21~11/15,77138,18879,58259,12667
+2026-12-13,odisha/sundargarh,odisha,Sundargarh,21~11/16,103609,8793,94816,14085
+2026-12-13,odisha/balangir,odisha,Balangir,21~11/17,60959,5529,55430,6215
+2026-12-13,odisha/bhadrak,odisha,Bhadrak,21~11/18,107931,23096,84835,19204
+2026-12-13,odisha/jajpur,odisha,Jajpur,21~11/19,78774,14526,64248,14359
+2026-12-13,odisha/sonepur,odisha,Sonepur,21~11/20,24603,2392,22211,1531
+2026-12-13,odisha/rayagada,odisha,Rayagada,21~11/21,16477,1493,14984,286
+2026-12-13,odisha/nayagarh,odisha,Nayagarh,21~11/22,37257,4671,32586,2042
+2026-12-13,odisha/kandhamal,odisha,Kandhamal,21~11/23,20337,797,19540,259
+2026-12-13,odisha/boudh,odisha,Boudh,21~11/24,16516,789,15727,666
+2026-12-13,odisha/mayurbhanj,odisha,Mayurbhanj,21~11/26,69143,10449,58694,10395
+2026-12-13,odisha/anugul,odisha,Anugul,21~11/27,87373,6283,81090,13596
+2026-12-13,odisha/bargarh,odisha,Bargarh,21~11/29,61993,5270,56723,7491
+2026-12-13,odisha/deogarh,odisha,Deogarh,21~11/30,16675,834,15841,1200
+2026-12-13,odisha/malkangiri,odisha,Malkangiri,21~11/31,11714,591,11123,60
+2026-12-13,odisha/nabarangpur,odisha,Nabarangpur,21~11/32,16907,635,16272,1600
+2026-12-13,puducherry/puducherry,puducherry,Puducherry,34~35/28,32095,10080,22015,1640
+2026-12-13,puducherry/karaikal,puducherry,Karaikal,34~35/34,4963,1390,3573,123
+2026-12-13,puducherry/mahe,puducherry,Mahe,34~35/35,387,167,220,3
+2026-12-13,puducherry/yanam,puducherry,Yanam,34~35/36,638,163,475,5
+2026-12-13,punjab/ludhiana,punjab,Ludhiana,3~22/1,263102,55197,207905,778
+2026-12-13,punjab/jalandhar,punjab,Jalandhar,3~22/2,92644,35103,57541,213
+2026-12-13,punjab/rupnagar,punjab,Rupnagar,3~22/3,26628,14613,12015,55
+2026-12-13,punjab/fatehgarh-sahib,punjab,Fatehgarh Sahib,3~22/4,19958,10098,9860,80
+2026-12-13,punjab/patiala,punjab,Patiala,3~22/5,75808,38223,37585,295
+2026-12-13,punjab/ferozepur,punjab,Ferozepur,3~22/6,25203,10730,14473,22
+2026-12-13,punjab/amritsar,punjab,Amritsar,3~22/8,84644,29611,55033,291
+2026-12-13,punjab/faridkot,punjab,Faridkot,3~22/9,17814,8179,9635,59
+2026-12-13,punjab/gurdaspur,punjab,Gurdaspur,3~22/10,36313,17299,19014,123
+2026-12-13,punjab/kapurthala,punjab,Kapurthala,3~22/11,24646,9505,15141,59
+2026-12-13,punjab/moga,punjab,Moga,3~22/12,22117,9016,13101,45
+2026-12-13,punjab/mansa,punjab,Mansa,3~22/13,20335,7078,13257,30
+2026-12-13,punjab/sri-muktsar-sahib,punjab,Sri Muktsar Sahib,3~22/14,23856,8026,15830,46
+2026-12-13,punjab/sbs-nagar,punjab,SBS Nagar,3~22/15,13437,6362,7075,42
+2026-12-13,punjab/barnala,punjab,Barnala,3~22/16,16916,6262,10654,24
+2026-12-13,punjab/bathinda,punjab,Bathinda,3~22/17,50202,19362,30840,101
+2026-12-13,punjab/hoshiarpur,punjab,Hoshiarpur,3~22/18,39533,19722,19811,130
+2026-12-13,punjab/sangrur,punjab,Sangrur,3~22/19,36272,15317,20955,110
+2026-12-13,punjab/pathankot,punjab,Pathankot,3~22/21,21259,10205,11054,12
+2026-12-13,punjab/tarn-taran,punjab,Tarn Taran,3~22/23,19695,6297,13398,34
+2026-12-13,punjab/sas-nagar,punjab,SAS Nagar,3~22/24,53910,25025,28885,144
+2026-12-13,punjab/fazilka,punjab,Fazilka,3~22/26,31002,12356,18646,22
+2026-12-13,punjab/malerkotla,punjab,Malerkotla,3~22/124,12927,5890,7037,50
+2026-12-13,rajasthan/rajsamand,rajasthan,Rajsamand,8~9/1,36594,8873,27721,374
+2026-12-13,rajasthan/alwar,rajasthan,Alwar,8~9/2,78253,18381,59872,1343
+2026-12-13,rajasthan/dausa,rajasthan,Dausa,8~9/3,39913,7955,31958,246
+2026-12-13,rajasthan/jaipur-metro-i,rajasthan,Jaipur Metro I,8~9/4,488811,60881,427930,8114
+2026-12-13,rajasthan/tonk,rajasthan,Tonk,8~9/5,41998,10050,31948,488
+2026-12-13,rajasthan/bikaner,rajasthan,Bikaner,8~9/6,57684,15043,42641,1453
+2026-12-13,rajasthan/ganganagar,rajasthan,Ganganagar,8~9/7,73948,15575,58373,740
+2026-12-13,rajasthan/merta-nagaur,rajasthan,Merta Nagaur,8~9/8,28348,7003,21345,625
+2026-12-13,rajasthan/udaipur,rajasthan,Udaipur,8~9/9,115644,18550,97094,2803
+2026-12-13,rajasthan/bundi,rajasthan,Bundi,8~9/10,30293,7129,23164,51
+2026-12-13,rajasthan/hanumangarh,rajasthan,Hanumangarh,8~9/11,47729,11862,35867,184
+2026-12-13,rajasthan/baran,rajasthan,Baran,8~9/12,30478,4028,26450,79
+2026-12-13,rajasthan/bharatpur,rajasthan,Bharatpur,8~9/13,44767,10929,33838,297
+2026-12-13,rajasthan/ajmer,rajasthan,Ajmer,8~9/14,76868,20868,56000,1054
+2026-12-13,rajasthan/jhunjhunu,rajasthan,Jhunjhunu,8~9/18,44501,10161,34340,406
+2026-12-13,rajasthan/pali,rajasthan,Pali,8~9/19,57481,12614,44867,1283
+2026-12-13,rajasthan/kota,rajasthan,Kota,8~9/20,110224,17063,93161,1810
+2026-12-13,rajasthan/jalore,rajasthan,Jalore,8~9/21,25266,4804,20462,294
+2026-12-13,rajasthan/jhalawar,rajasthan,Jhalawar,8~9/22,43960,4234,39726,130
+2026-12-13,rajasthan/pratapgarh,rajasthan,Pratapgarh,8~9/23,13818,2275,11543,54
+2026-12-13,rajasthan/dungarpur,rajasthan,Dungarpur,8~9/24,16577,2620,13957,14
+2026-12-13,rajasthan/banswara,rajasthan,Banswara,8~9/25,19973,2719,17254,47
+2026-12-13,rajasthan/sirohi,rajasthan,Sirohi,8~9/26,26185,5729,20456,209
+2026-12-13,rajasthan/barmer,rajasthan,BARMER,8~9/27,26206,5622,20584,1088
+2026-12-13,rajasthan/jodhpur-metro,rajasthan,Jodhpur Metro,8~9/28,121068,21539,99529,3369
+2026-12-13,rajasthan/karauli,rajasthan,Karauli,8~9/29,24413,4082,20331,169
+2026-12-13,rajasthan/chittorgarh,rajasthan,Chittorgarh,8~9/30,48971,9282,39689,389
+2026-12-13,rajasthan/bhilwara,rajasthan,Bhilwara,8~9/31,81504,16201,65303,648
+2026-12-13,rajasthan/jaisalmer,rajasthan,Jaisalmer,8~9/32,12120,1481,10639,82
+2026-12-13,rajasthan/churu,rajasthan,Churu,8~9/33,39022,8449,30573,420
+2026-12-13,rajasthan/dholpur,rajasthan,Dholpur,8~9/34,28458,6130,22328,337
+2026-12-13,rajasthan/sikar,rajasthan,Sikar,8~9/35,66969,18753,48216,505
+2026-12-13,rajasthan/sawai-madhopur,rajasthan,Sawai Madhopur,8~9/36,32487,8478,24009,124
+2026-12-13,rajasthan/jaipur-district,rajasthan,Jaipur District,8~9/38,50204,14282,35922,1602
+2026-12-13,rajasthan/jodhpur-district,rajasthan,Jodhpur District,8~9/39,18566,3127,15439,567
+2026-12-13,rajasthan/jaipur-metro-ii,rajasthan,Jaipur Metro II,8~9/40,441039,34456,406583,7532
+2026-12-13,rajasthan/beawer,rajasthan,BEAWER,8~9/106,40551,9826,30725,570
+2026-12-13,rajasthan/balotra,rajasthan,BALOTRA,8~9/107,11130,2329,8801,188
+2026-12-13,rajasthan/deeg,rajasthan,DEEG,8~9/108,24715,4572,20143,992
+2026-12-13,rajasthan/kotputli-behror,rajasthan,KOTPUTLI BEHROR,8~9/109,43780,13503,30277,696
+2026-12-13,rajasthan/phalodi,rajasthan,PHALODI,8~9/110,9847,1211,8636,70
+2026-12-13,rajasthan/salumber,rajasthan,SALUMBER,8~9/111,8529,785,7744,56
+2026-12-13,rajasthan/didwana-kuchaman,rajasthan,DIDWANA KUCHAMAN,8~9/112,22642,5703,16939,139
+2026-12-13,rajasthan/khairtal-tijara,rajasthan,KHAIRTAL TIJARA,8~9/113,36995,8584,28411,618
+2026-12-13,sikkim/namchi,sikkim,Namchi,11~24/1,649,259,390,0
+2026-12-13,sikkim/mangan,sikkim,Mangan,11~24/2,52,28,24,0
+2026-12-13,sikkim/gyalshing,sikkim,Gyalshing,11~24/3,175,78,97,0
+2026-12-13,sikkim/gangtok,sikkim,Gangtok,11~24/4,1107,494,613,4
+2026-12-13,sikkim/pakyong,sikkim,PAKYONG,11~24/6,348,119,229,0
+2026-12-13,sikkim/soreng,sikkim,SORENG,11~24/7,154,77,77,0
+2026-12-13,tamil-nadu/dharmapuri,tamil-nadu,Dharmapuri,33~10/1,30133,16302,13831,683
+2026-12-13,tamil-nadu/pudukkottai,tamil-nadu,Pudukkottai,33~10/2,34800,14161,20639,885
+2026-12-13,tamil-nadu/tirunelveli,tamil-nadu,Tirunelveli,33~10/3,69026,18258,50768,912
+2026-12-13,tamil-nadu/theni,tamil-nadu,Theni,33~10/4,33213,9672,23541,279
+2026-12-13,tamil-nadu/namakkal,tamil-nadu,Namakkal,33~10/5,33286,17778,15508,574
+2026-12-13,tamil-nadu/nagapattinam,tamil-nadu,Nagapattinam,33~10/6,13873,5610,8263,189
+2026-12-13,tamil-nadu/kanniyakumari,tamil-nadu,Kanniyakumari,33~10/7,57394,16019,41375,1096
+2026-12-13,tamil-nadu/tiruchirappalli,tamil-nadu,Tiruchirappalli,33~10/8,67693,28544,39149,1811
+2026-12-13,tamil-nadu/thoothukudi,tamil-nadu,Thoothukudi,33~10/9,52786,13745,39041,443
+2026-12-13,tamil-nadu/viluppuram,tamil-nadu,Viluppuram,33~10/10,47031,19905,27126,1007
+2026-12-13,tamil-nadu/vellore,tamil-nadu,Vellore,33~10/11,26907,12751,14156,1013
+2026-12-13,tamil-nadu/salem,tamil-nadu,Salem,33~10/12,78209,40783,37426,2657
+2026-12-13,tamil-nadu/chennai,tamil-nadu,Chennai,33~10/13,129564,44380,85184,3693
+2026-12-13,tamil-nadu/virudhunagar,tamil-nadu,Virudhunagar,33~10/14,46809,16792,30017,856
+2026-12-13,tamil-nadu/madurai,tamil-nadu,Madurai,33~10/15,98316,33155,65161,2844
+2026-12-13,tamil-nadu/the-nilgiris,tamil-nadu,The Nilgiris,33~10/16,8223,2888,5335,76
+2026-12-13,tamil-nadu/thanjavur,tamil-nadu,Thanjavur,33~10/17,52192,20183,32009,1068
+2026-12-13,tamil-nadu/coimbatore,tamil-nadu,Coimbatore,33~10/18,102327,40589,61738,2567
+2026-12-13,tamil-nadu/karur,tamil-nadu,Karur,33~10/19,29066,12383,16683,396
+2026-12-13,tamil-nadu/cuddalore,tamil-nadu,Cuddalore,33~10/20,69272,35224,34048,2503
+2026-12-13,tamil-nadu/ramanathapuram,tamil-nadu,Ramanathapuram,33~10/21,33793,8586,25207,660
+2026-12-13,tamil-nadu/tiruvannamalai,tamil-nadu,Tiruvannamalai,33~10/22,51553,21532,30021,2212
+2026-12-13,tamil-nadu/perambalur,tamil-nadu,Perambalur,33~10/23,11625,5566,6059,412
+2026-12-13,tamil-nadu/erode,tamil-nadu,Erode,33~10/24,53156,23705,29451,714
+2026-12-13,tamil-nadu/tiruvarur,tamil-nadu,Tiruvarur,33~10/25,22956,6313,16643,285
+2026-12-13,tamil-nadu/krishnagiri,tamil-nadu,Krishnagiri,33~10/26,47556,21482,26074,1940
+2026-12-13,tamil-nadu/dindigul,tamil-nadu,Dindigul,33~10/27,46631,20647,25984,2027
+2026-12-13,tamil-nadu/sivagangai,tamil-nadu,Sivagangai,33~10/29,34405,11799,22606,1079
+2026-12-13,tamil-nadu/ariyalur,tamil-nadu,Ariyalur,33~10/30,17681,6129,11552,382
+2026-12-13,tamil-nadu/kancheepuram,tamil-nadu,Kancheepuram,33~10/31,32560,14516,18044,1877
+2026-12-13,tamil-nadu/tiruvallur,tamil-nadu,Tiruvallur,33~10/32,79378,35020,44358,3243
+2026-12-13,tamil-nadu/tiruppur,tamil-nadu,Tiruppur,33~10/33,60752,24145,36607,874
+2026-12-13,tamil-nadu/mayiladuthurai,tamil-nadu,Mayiladuthurai,33~10/34,13098,6229,6869,160
+2026-12-13,tamil-nadu/kallakurichi,tamil-nadu,Kallakurichi,33~10/35,32262,16349,15913,846
+2026-12-13,tamil-nadu/tenkasi,tamil-nadu,Tenkasi,33~10/36,44928,13969,30959,364
+2026-12-13,tamil-nadu/tirupathur,tamil-nadu,Tirupathur,33~10/37,22050,8165,13885,343
+2026-12-13,tamil-nadu/chengalpattu,tamil-nadu,Chengalpattu,33~10/38,55984,22922,33062,3421
+2026-12-13,tamil-nadu/ranipet,tamil-nadu,Ranipet,33~10/39,20269,7527,12742,479
+2026-12-13,telangana/adilabad,telangana,Adilabad,36~29/1,10543,1964,8579,30
+2026-12-13,telangana/hyderabad-ccc,telangana,Hyderabad CCC,36~29/2,191536,54576,136960,2838
+2026-12-13,telangana/karimnagar,telangana,Karimnagar,36~29/3,42231,13248,28983,886
+2026-12-13,telangana/khammam,telangana,Khammam,36~29/4,37267,12129,25138,289
+2026-12-13,telangana/mahabubnagar,telangana,Mahabubnagar,36~29/5,17574,6782,10792,67
+2026-12-13,telangana/medak,telangana,Medak,36~29/6,13119,3796,9323,46
+2026-12-13,telangana/nalgonda,telangana,Nalgonda,36~29/7,44038,15586,28452,490
+2026-12-13,telangana/nizamabad,telangana,Nizamabad,36~29/8,23160,7003,16157,69
+2026-12-13,telangana/rangareddy,telangana,Rangareddy,36~29/9,146025,58502,87523,3218
+2026-12-13,telangana/warangal,telangana,Warangal,36~29/10,27538,10456,17082,1251
+2026-12-13,telangana/hyderabad-msj,telangana,Hyderabad MSJ,36~29/11,0,0,0,0
+2026-12-13,telangana/bhadradri-kothagudem,telangana,Bhadradri Kothagudem,36~29/13,23235,3615,19620,118
+2026-12-13,telangana/hanumakonda,telangana,Hanumakonda,36~29/14,33231,14654,18577,962
+2026-12-13,telangana/jagitial,telangana,Jagitial,36~29/15,18104,5375,12729,202
+2026-12-13,telangana/jangoan,telangana,Jangoan,36~29/16,12666,5709,6957,253
+2026-12-13,telangana/jayashankar-bhupalapally,telangana,Jayashankar Bhupalapally,36~29/17,9634,2406,7228,97
+2026-12-13,telangana/jogulamba-gadwal,telangana,Jogulamba Gadwal,36~29/18,8324,3449,4875,47
+2026-12-13,telangana/kamareddy,telangana,Kamareddy,36~29/19,16174,3420,12754,35
+2026-12-13,telangana/kumuram-bheem-asifabad,telangana,Kumuram Bheem Asifabad,36~29/20,6255,1500,4755,18
+2026-12-13,telangana/mahabubabad,telangana,Mahabubabad,36~29/21,12178,3654,8524,116
+2026-12-13,telangana/mancherial,telangana,Mancherial,36~29/22,20238,6258,13980,34
+2026-12-13,telangana/medchal-malkajgiri,telangana,Medchal Malkajgiri,36~29/23,101252,34268,66984,1476
+2026-12-13,telangana/mulugu,telangana,Mulugu,36~29/24,3827,791,3036,49
+2026-12-13,telangana/nagarkurnool,telangana,Nagarkurnool,36~29/25,14659,6508,8151,61
+2026-12-13,telangana/narayanpet,telangana,Narayanpet,36~29/26,8470,2722,5748,18
+2026-12-13,telangana/nirmal,telangana,Nirmal,36~29/27,7884,1916,5968,104
+2026-12-13,telangana/peddapalli,telangana,Peddapalli,36~29/28,19050,6127,12923,249
+2026-12-13,telangana/rajanna-siricilla,telangana,Rajanna Siricilla,36~29/29,14968,4831,10137,210
+2026-12-13,telangana/sangareddy,telangana,Sangareddy,36~29/30,35796,16010,19786,273
+2026-12-13,telangana/siddipet,telangana,Siddipet,36~29/31,26611,8979,17632,235
+2026-12-13,telangana/suryapet,telangana,Suryapet,36~29/32,29366,8023,21343,328
+2026-12-13,telangana/vikarabad,telangana,Vikarabad,36~29/33,18027,8010,10017,147
+2026-12-13,telangana/wanaparthy,telangana,Wanaparthy,36~29/34,11642,4233,7409,47
+2026-12-13,telangana/yadadri-bhuvanagiri,telangana,Yadadri Bhuvanagiri,36~29/35,23831,9524,14307,272
+2026-12-13,telangana/hyderabad-cscc,telangana,Hyderabad CSCC,36~29/36,0,0,0,0
+2026-12-13,telangana/hyderabad-cbi,telangana,Hyderabad CBI,36~29/79,0,0,0,0
+2026-12-13,dadra-and-nagar-haveli-and-daman-and-diu/diu,dadra-and-nagar-haveli-and-daman-and-diu,Diu,38~38/1,806,472,334,8
+2026-12-13,dadra-and-nagar-haveli-and-daman-and-diu/daman,dadra-and-nagar-haveli-and-daman-and-diu,Daman,38~38/2,2740,1127,1613,120
+2026-12-13,dadra-and-nagar-haveli-and-daman-and-diu/silvassa,dadra-and-nagar-haveli-and-daman-and-diu,Silvassa,38~38/3,5190,2322,2868,132
+2026-12-13,tripura/west-tripura,tripura,West Tripura,16~20/1,52139,6862,45277,359
+2026-12-13,tripura/north-tripura,tripura,North Tripura,16~20/2,7551,1572,5979,27
+2026-12-13,tripura/south-tripura,tripura,South Tripura,16~20/3,7106,1061,6045,5
+2026-12-13,tripura/unakoti,tripura,Unakoti,16~20/5,4230,1195,3035,8
+2026-12-13,tripura/gomati,tripura,Gomati,16~20/6,5528,1308,4220,4
+2026-12-13,tripura/sepahijala,tripura,Sepahijala,16~20/9,6199,1027,5172,85
+2026-12-13,tripura/khowai,tripura,Khowai,16~20/10,3866,555,3311,1
+2026-12-13,tripura/dhalai,tripura,Dhalai,16~20/11,4662,532,4130,2
+2026-12-13,uttar-pradesh/prayagraj,uttar-pradesh,Prayagraj,9~13/1,643747,79677,564070,108568
+2026-12-13,uttar-pradesh/bareilly,uttar-pradesh,Bareilly,9~13/2,263441,22855,240586,34490
+2026-12-13,uttar-pradesh/gorakhpur,uttar-pradesh,Gorakhpur,9~13/3,345392,62674,282718,72660
+2026-12-13,uttar-pradesh/hardoi,uttar-pradesh,Hardoi,9~13/4,201516,21833,179683,34152
+2026-12-13,uttar-pradesh/chitrakoot,uttar-pradesh,Chitrakoot,9~13/5,67675,6225,61450,2374
+2026-12-13,uttar-pradesh/meerut,uttar-pradesh,Meerut,9~13/6,310982,31812,279170,27676
+2026-12-13,uttar-pradesh/bahraich,uttar-pradesh,Bahraich,9~13/7,255888,28817,227071,33935
+2026-12-13,uttar-pradesh/ghaziabad,uttar-pradesh,Ghaziabad,9~13/8,1109154,28012,1081142,54934
+2026-12-13,uttar-pradesh/fatehpur,uttar-pradesh,Fatehpur,9~13/9,130827,18876,111951,25355
+2026-12-13,uttar-pradesh/lakhimpur-kheri,uttar-pradesh,Lakhimpur Kheri,9~13/10,208565,22737,185828,19424
+2026-12-13,uttar-pradesh/shravasti,uttar-pradesh,Shravasti,9~13/11,48413,7944,40469,5710
+2026-12-13,uttar-pradesh/jaunpur,uttar-pradesh,Jaunpur,9~13/12,232621,63072,169549,46958
+2026-12-13,uttar-pradesh/pilibhit,uttar-pradesh,Pilibhit,9~13/13,92580,10809,81771,11936
+2026-12-13,uttar-pradesh/mainpuri,uttar-pradesh,Mainpuri,9~13/14,115364,17886,97478,16440
+2026-12-13,uttar-pradesh/ambedkar-nagar,uttar-pradesh,Ambedkar Nagar,9~13/15,106761,23641,83120,15599
+2026-12-13,uttar-pradesh/sitapur,uttar-pradesh,Sitapur,9~13/16,216620,21086,195534,50539
+2026-12-13,uttar-pradesh/auraiya,uttar-pradesh,Auraiya,9~13/17,80541,15130,65411,13442
+2026-12-13,uttar-pradesh/budaun,uttar-pradesh,Budaun,9~13/18,172584,14338,158246,22479
+2026-12-13,uttar-pradesh/kanpur-nagar,uttar-pradesh,Kanpur Nagar,9~13/19,426806,55208,371598,102637
+2026-12-13,uttar-pradesh/gautam-buddha-nagar,uttar-pradesh,Gautam Buddha Nagar,9~13/20,1012176,30695,981481,45076
+2026-12-13,uttar-pradesh/ballia,uttar-pradesh,Ballia,9~13/21,293343,35276,258067,37659
+2026-12-13,uttar-pradesh/bhadohi-sr-nagar,uttar-pradesh,Bhadohi SR Nagar,9~13/22,74362,17992,56370,8939
+2026-12-13,uttar-pradesh/lalitpur,uttar-pradesh,Lalitpur,9~13/23,133112,7940,125172,7898
+2026-12-13,uttar-pradesh/lucknow,uttar-pradesh,Lucknow,9~13/24,486364,69400,416964,104225
+2026-12-13,uttar-pradesh/etah,uttar-pradesh,Etah,9~13/25,159347,11684,147663,8111
+2026-12-13,uttar-pradesh/muzaffarnagar,uttar-pradesh,Muzaffarnagar,9~13/26,175228,13552,161676,34063
+2026-12-13,uttar-pradesh/varanasi,uttar-pradesh,Varanasi,9~13/27,286246,61979,224267,53897
+2026-12-13,uttar-pradesh/ghazipur,uttar-pradesh,Ghazipur,9~13/28,175293,43219,132074,41700
+2026-12-13,uttar-pradesh/firozabad,uttar-pradesh,Firozabad,9~13/29,171614,17463,154151,35540
+2026-12-13,uttar-pradesh/agra,uttar-pradesh,Agra,9~13/30,628186,33563,594623,48443
+2026-12-13,uttar-pradesh/pratapgarh,uttar-pradesh,Pratapgarh,9~13/31,191170,57431,133739,35234
+2026-12-13,uttar-pradesh/etawah,uttar-pradesh,Etawah,9~13/33,79413,12959,66454,8689
+2026-12-13,uttar-pradesh/kushinagar,uttar-pradesh,Kushinagar,9~13/34,188858,41394,147464,46582
+2026-12-13,uttar-pradesh/amroha,uttar-pradesh,Amroha,9~13/35,88335,10390,77945,5730
+2026-12-13,uttar-pradesh/barabanki,uttar-pradesh,Barabanki,9~13/36,254201,22763,231438,24197
+2026-12-13,uttar-pradesh/kaushambi,uttar-pradesh,Kaushambi,9~13/37,92521,10630,81891,12593
+2026-12-13,uttar-pradesh/mahoba,uttar-pradesh,Mahoba,9~13/38,52043,6946,45097,2508
+2026-12-13,uttar-pradesh/banda,uttar-pradesh,Banda,9~13/39,141128,11984,129144,10156
+2026-12-13,uttar-pradesh/kasganj,uttar-pradesh,Kasganj,9~13/40,82907,7066,75841,4844
+2026-12-13,uttar-pradesh/deoria,uttar-pradesh,Deoria,9~13/41,163522,37558,125964,43201
+2026-12-13,uttar-pradesh/mau,uttar-pradesh,Mau,9~13/42,158870,29022,129848,28386
+2026-12-13,uttar-pradesh/aligarh,uttar-pradesh,Aligarh,9~13/43,300420,26474,273946,33179
+2026-12-13,uttar-pradesh/azamgarh,uttar-pradesh,Azamgarh,9~13/44,230327,68049,162278,26756
+2026-12-13,uttar-pradesh/baghpat,uttar-pradesh,Baghpat,9~13/45,74973,7152,67821,7278
+2026-12-13,uttar-pradesh/basti,uttar-pradesh,Basti,9~13/46,166653,24657,141996,26955
+2026-12-13,uttar-pradesh/bijnor,uttar-pradesh,Bijnor,9~13/47,264343,22171,242172,25653
+2026-12-13,uttar-pradesh/bulandshahr,uttar-pradesh,Bulandshahr,9~13/48,326842,19809,307033,31445
+2026-12-13,uttar-pradesh/ayodhya,uttar-pradesh,Ayodhya,9~13/49,195750,52091,143659,37136
+2026-12-13,uttar-pradesh/gonda,uttar-pradesh,Gonda,9~13/50,202770,39534,163236,36541
+2026-12-13,uttar-pradesh/kanpur-dehat,uttar-pradesh,Kanpur Dehat,9~13/51,203082,19314,183768,23175
+2026-12-13,uttar-pradesh/maharajganj,uttar-pradesh,Maharajganj,9~13/52,133053,24925,108128,23740
+2026-12-13,uttar-pradesh/mathura,uttar-pradesh,Mathura,9~13/53,222812,25297,197515,17385
+2026-12-13,uttar-pradesh/moradabad,uttar-pradesh,Moradabad,9~13/54,289492,18461,271031,19575
+2026-12-13,uttar-pradesh/raebareli,uttar-pradesh,Raebareli,9~13/55,172672,35374,137298,27908
+2026-12-13,uttar-pradesh/rampur,uttar-pradesh,Rampur,9~13/56,107717,7193,100524,11489
+2026-12-13,uttar-pradesh/saharanpur,uttar-pradesh,Saharanpur,9~13/57,214662,21512,193150,30333
+2026-12-13,uttar-pradesh/shahjahanpur,uttar-pradesh,Shahjahanpur,9~13/58,182925,15538,167387,19449
+2026-12-13,uttar-pradesh/siddharthnagar,uttar-pradesh,Siddharthnagar,9~13/59,143997,24877,119120,27612
+2026-12-13,uttar-pradesh/sonbhadra,uttar-pradesh,Sonbhadra,9~13/60,89857,10069,79788,14588
+2026-12-13,uttar-pradesh/sultanpur,uttar-pradesh,Sultanpur,9~13/61,262024,74895,187129,73128
+2026-12-13,uttar-pradesh/unnao,uttar-pradesh,Unnao,9~13/62,155103,21689,133414,14020
+2026-12-13,uttar-pradesh/farrukhabad,uttar-pradesh,Farrukhabad,9~13/63,102049,17200,84849,13970
+2026-12-13,uttar-pradesh/hamirpur,uttar-pradesh,Hamirpur,9~13/64,56390,9007,47383,8913
+2026-12-13,uttar-pradesh/hathras,uttar-pradesh,Hathras,9~13/65,96491,12830,83661,11906
+2026-12-13,uttar-pradesh/jhansi,uttar-pradesh,Jhansi,9~13/66,127776,16734,111042,16204
+2026-12-13,uttar-pradesh/balrampur,uttar-pradesh,Balrampur,9~13/67,91174,18010,73164,16026
+2026-12-13,uttar-pradesh/mirzapur,uttar-pradesh,Mirzapur,9~13/68,107192,17327,89865,18552
+2026-12-13,uttar-pradesh/kannauj,uttar-pradesh,Kannauj,9~13/69,94804,15749,79055,7719
+2026-12-13,uttar-pradesh/jalaun,uttar-pradesh,Jalaun,9~13/70,110828,17802,93026,13233
+2026-12-13,uttar-pradesh/santkabir-nagar,uttar-pradesh,Santkabir Nagar,9~13/71,102398,12348,90050,13477
+2026-12-13,uttar-pradesh/hapur,uttar-pradesh,Hapur,9~13/73,131108,7750,123358,15345
+2026-12-13,uttar-pradesh/sambhal-at-chandausi,uttar-pradesh,Sambhal at Chandausi,9~13/74,105007,17625,87382,10416
+2026-12-13,uttar-pradesh/chandauli,uttar-pradesh,Chandauli,9~13/75,117577,13919,103658,15617
+2026-12-13,uttar-pradesh/shamli-at-kairana,uttar-pradesh,Shamli at Kairana,9~13/76,70887,5996,64891,1353
+2026-12-13,uttarakhand/nainital,uttarakhand,Nainital,5~15/1,27287,4958,22329,101
+2026-12-13,uttarakhand/pauri-garhwal,uttarakhand,Pauri Garhwal,5~15/2,10064,2002,8062,22
+2026-12-13,uttarakhand/tehri-garhwal,uttarakhand,Tehri Garhwal,5~15/3,3472,732,2740,19
+2026-12-13,uttarakhand/udham-singh-nagar,uttarakhand,Udham Singh Nagar,5~15/4,66553,8840,57713,435
+2026-12-13,uttarakhand/dehradun,uttarakhand,Dehradun,5~15/5,106540,17683,88857,2572
+2026-12-13,uttarakhand/uttarkashi,uttarakhand,Uttarkashi,5~15/6,1699,544,1155,6
+2026-12-13,uttarakhand/almora,uttarakhand,Almora,5~15/7,2574,702,1872,10
+2026-12-13,uttarakhand/chamoli,uttarakhand,Chamoli,5~15/8,1380,365,1015,6
+2026-12-13,uttarakhand/haridwar,uttarakhand,Haridwar,5~15/9,83209,14585,68624,1992
+2026-12-13,uttarakhand/champawat,uttarakhand,Champawat,5~15/13,1137,216,921,2
+2026-12-13,uttarakhand/bageshwar,uttarakhand,Bageshwar,5~15/14,802,199,603,0
+2026-12-13,uttarakhand/pithoragarh,uttarakhand,Pithoragarh,5~15/15,2365,438,1927,1
+2026-12-13,uttarakhand/rudraprayag,uttarakhand,Rudraprayag,5~15/16,568,142,426,3
+2026-12-13,west-bengal/malda,west-bengal,Malda,19~16/1,105542,14394,91148,11333
+2026-12-13,west-bengal/hooghly,west-bengal,Hooghly,19~16/2,144528,38047,106481,17949
+2026-12-13,west-bengal/calcutta,west-bengal,Calcutta,19~16/3,1736703,43069,1693634,259014
+2026-12-13,west-bengal/jalpaiguri,west-bengal,Jalpaiguri,19~16/4,83048,13833,69215,19768
+2026-12-13,west-bengal/coochbehar,west-bengal,Coochbehar,19~16/6,49779,6643,43136,8392
+2026-12-13,west-bengal/paschim-medinpur,west-bengal,Paschim Medinpur,19~16/7,126075,31618,94457,16598
+2026-12-13,west-bengal/birbhum,west-bengal,Birbhum,19~16/8,74959,18834,56125,6313
+2026-12-13,west-bengal/purba-medinipur,west-bengal,Purba Medinipur,19~16/9,126034,32240,93794,15164
+2026-12-13,west-bengal/purulia,west-bengal,Purulia,19~16/10,36610,11383,25227,5210
+2026-12-13,west-bengal/howrah,west-bengal,Howrah,19~16/11,127961,39540,88421,26855
+2026-12-13,west-bengal/murshidabad,west-bengal,Murshidabad,19~16/12,245517,44781,200736,54003
+2026-12-13,west-bengal/south-dinajpur,west-bengal,South Dinajpur,19~16/13,47644,7255,40389,5120
+2026-12-13,west-bengal/north-twenty-four-parganas,west-bengal,North  Twenty Four Parganas,19~16/14,394016,93871,300145,64531
+2026-12-13,west-bengal/darjeeling,west-bengal,Darjeeling,19~16/17,46894,8637,38257,2798
+2026-12-13,west-bengal/purba-bardhaman,west-bengal,Purba Bardhaman,19~16/18,111204,26558,84646,9998
+2026-12-13,west-bengal/bankura,west-bengal,Bankura,19~16/19,50236,12934,37302,3835
+2026-12-13,west-bengal/south-twenty-four-parganas,west-bengal,South Twenty Four Parganas,19~16/20,434310,145038,289272,132809
+2026-12-13,west-bengal/north-dinajpur,west-bengal,North Dinajpur,19~16/21,60187,15107,45080,7404
+2026-12-13,west-bengal/nadia,west-bengal,Nadia,19~16/22,173645,30498,143147,35041
+2026-12-13,west-bengal/kalimpong,west-bengal,kalimpong,19~16/23,1522,371,1151,31
+2026-12-13,west-bengal/paschim-bardhaman,west-bengal,Paschim Bardhaman,19~16/24,119437,22451,96986,6562
+2026-12-13,west-bengal/jhargram,west-bengal,Jhargram,19~16/25,16372,2955,13417,1543
+2026-12-13,west-bengal/alipurduar,west-bengal,Alipurduar,19~16/26,29038,4066,24972,3716
