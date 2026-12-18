@@ -78,3 +78,6 @@ read_on,run,started_at,finished_at,requests,rows,gaps,status,note
 2026-12-17,daily,2026-12-17T01:30:49.938Z,2026-12-17T01:45:49.524Z,24,0,0,failed,NJDG page 24~17/state failed: HTTP 503
 2026-12-17,high_courts,2026-12-17T01:45:50.558Z,2026-12-17T01:46:53.797Z,7,25,0,ok,
 2026-12-17,supreme_court,2026-12-17T01:46:53.800Z,2026-12-17T01:46:54.222Z,1,1,0,ok,
+2026-12-18,daily,2026-12-18T01:30:49.867Z,2026-12-18T01:36:00.833Z,6,0,0,failed,NJDG page 35~28/state failed: HTTP 503
+2026-12-18,high_courts,2026-12-18T01:36:01.884Z,2026-12-18T01:37:13.572Z,7,25,0,ok,
+2026-12-18,supreme_court,2026-12-18T01:37:13.577Z,2026-12-18T01:37:14.002Z,1,1,0,ok,

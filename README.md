@@ -16,11 +16,11 @@ NJDG only ever shows today's numbers. This repo keeps the days.
 | district-measures | 1,30,974 | 2026-12-13 | `data/latest/district-measures.csv` |
 | national-history | 327 | 2018-11-22 to 2026-12-16 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| high-courts-history | 18 | 2026-11-30 to 2026-12-17 | `data/high-courts/history.csv` |
-| high-courts | 450 | 2026-11-30 to 2026-12-17 | `data/high-courts/courts.csv` |
-| high-court-measures | 5,310 | 2026-11-30 to 2026-12-17 | `data/high-courts/measures/` (2 files) |
-| supreme-court-history | 18 | 2026-11-30 to 2026-12-17 | `data/supreme-court/history.csv` |
-| runs | 79 | 2026-11-09 to 2026-12-17 | `data/runs.csv` |
+| high-courts-history | 19 | 2026-11-30 to 2026-12-18 | `data/high-courts/history.csv` |
+| high-courts | 475 | 2026-11-30 to 2026-12-18 | `data/high-courts/courts.csv` |
+| high-court-measures | 5,605 | 2026-11-30 to 2026-12-18 | `data/high-courts/measures/` (2 files) |
+| supreme-court-history | 19 | 2026-11-30 to 2026-12-18 | `data/supreme-court/history.csv` |
+| runs | 82 | 2026-11-09 to 2026-12-18 | `data/runs.csv` |
 
 ## Quick start
 
