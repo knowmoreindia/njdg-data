@@ -4,23 +4,23 @@ How many cases are pending in each of India's 765 court districts, read from the
 
 NJDG only ever shows today's numbers. This repo keeps the days.
 
-**Latest week (2026-W50, read 2026-12-13):** 5.36 crore cases pending in district and taluka courts, 5,35,68,167 in all. 1.13 crore civil, 4.23 crore criminal.
+**Latest week (2026-W51, read 2026-12-20):** 5.37 crore cases pending in district and taluka courts, 5,36,56,925 in all. 1.13 crore civil, 4.24 crore criminal.
 
 ## At a glance
 
 | Table | Rows | Period | Where |
 | --- | ---: | --- | --- |
-| daily | 28,303 | 2026-11-09 to 2026-12-19 | `data/daily/` (2 files) |
+| daily | 29,068 | 2026-11-09 to 2026-12-20 | `data/daily/` (2 files) |
 | daily-gaps | 2 | 2026-11-17 to 2026-11-26 | `data/daily/gaps.csv` |
-| districts-history | 3,060 | 2026-11-09 to 2026-12-13 | `data/districts-history.csv` |
-| district-measures | 1,30,974 | 2026-12-13 | `data/latest/district-measures.csv` |
-| national-history | 328 | 2018-11-22 to 2026-12-19 | `data/national/history.csv` |
+| districts-history | 3,825 | 2026-11-09 to 2026-12-20 | `data/districts-history.csv` |
+| district-measures | 1,30,988 | 2026-12-20 | `data/latest/district-measures.csv` |
+| national-history | 329 | 2018-11-22 to 2026-12-20 | `data/national/history.csv` |
 | national-gaps | 23 |  | `data/national/gaps.csv` |
-| high-courts-history | 20 | 2026-11-30 to 2026-12-19 | `data/high-courts/history.csv` |
-| high-courts | 500 | 2026-11-30 to 2026-12-19 | `data/high-courts/courts.csv` |
-| high-court-measures | 5,900 | 2026-11-30 to 2026-12-19 | `data/high-courts/measures/` (2 files) |
-| supreme-court-history | 20 | 2026-11-30 to 2026-12-19 | `data/supreme-court/history.csv` |
-| runs | 85 | 2026-11-09 to 2026-12-19 | `data/runs.csv` |
+| high-courts-history | 21 | 2026-11-30 to 2026-12-20 | `data/high-courts/history.csv` |
+| high-courts | 525 | 2026-11-30 to 2026-12-20 | `data/high-courts/courts.csv` |
+| high-court-measures | 6,195 | 2026-11-30 to 2026-12-20 | `data/high-courts/measures/` (2 files) |
+| supreme-court-history | 21 | 2026-11-30 to 2026-12-20 | `data/supreme-court/history.csv` |
+| runs | 89 | 2026-11-09 to 2026-12-20 | `data/runs.csv` |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/weekly/<week>/district-measures.csv` | The weekly detail in long form: 7 age bands, case types, stages, year of filing, purpose of the next hearing, and cases filed and disposed of each year |
 | `data/districts-history.csv` | Every weekly `districts.csv` stacked |
 | `data/latest/` | The newest weekly files, and the full snapshot as JSON |
-| `data/national/history.csv` | All-India figures back to 22 November 2018, 328 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
+| `data/national/history.csv` | All-India figures back to 22 November 2018, 329 days so far. Before 9 November 2026 each row comes from a copy of NJDG's page saved on the Internet Archive, linked in `source` |
 | `data/high-courts/history.csv` | All High Courts by day: pending civil, criminal and total, and how many were filed more than a year ago |
 | `data/high-courts/courts.csv` | A row per High Court per day: pending and disposed of, civil and criminal, and orders uploaded, from NJDG's summary report |
 | `data/high-courts/measures/<YYYY-MM>.csv` | All High Courts together, by day, in long form: 7 age bands, matter types, case types, stages, year of filing, and cases filed and disposed of each year |
@@ -52,7 +52,7 @@ Each district has a stable `id` like `bihar/patna`, the same in every file.
 | `data/runs.csv` | A log of every read, including ones that failed |
 | `codebook.csv` | Every column and what it counts (also as `datapackage.json`) |
 
-4 weekly snapshots so far. District readings start on 9 November 2026.
+5 weekly snapshots so far. District readings start on 9 November 2026.
 
 ## Going further back
 
@@ -77,14 +77,14 @@ District figures start when this repo did, because NJDG doesn't publish its past
 
 ## How to cite
 
-Know More India, *NJDG data*, version 2026-12-13, https://github.com/knowmoreindia/njdg-data. Licensed CC BY 4.0.
+Know More India, *NJDG data*, version 2026-12-20, https://github.com/knowmoreindia/njdg-data. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_njdg_data,
   author = {{Know More India}},
   title = {NJDG data},
   year = {2026},
-  version = {2026-12-13},
+  version = {2026-12-20},
   howpublished = {\url{https://github.com/knowmoreindia/njdg-data}}
 }
 ```

@@ -2,6 +2,10 @@
 
 One entry per weekly snapshot, newest first. Daily readings are listed in data/runs.csv.
 
+## 2026-W51
+
+Read on 2026-12-20. 765 districts, 5,36,56,925 pending cases (1,12,65,436 civil, 4,23,91,489 criminal).
+
 ## 2026-W50
 
 Read on 2026-12-13. 765 districts, 5,35,68,167 pending cases (1,12,59,988 civil, 4,23,08,179 criminal).
