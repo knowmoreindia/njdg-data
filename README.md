@@ -20,7 +20,7 @@ NJDG only ever shows today's numbers. This repo keeps the days.
 | high-courts | 625 | 2026-11-30 to 2026-12-27 | `data/high-courts/courts.csv` |
 | high-court-measures | 7,374 | 2026-11-30 to 2026-12-27 | `data/high-courts/measures/` (2 files) |
 | supreme-court-history | 25 | 2026-11-30 to 2026-12-27 | `data/supreme-court/history.csv` |
-| runs | 101 | 2026-11-09 to 2026-12-27 | `data/runs.csv` |
+| runs | 103 | 2026-11-09 to 2026-12-27 | `data/runs.csv` |
 
 ## Quick start
 
