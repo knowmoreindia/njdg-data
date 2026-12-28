@@ -104,3 +104,6 @@ read_on,run,started_at,finished_at,requests,rows,gaps,status,note
 2026-12-27,daily,2026-12-27T11:30:33.961Z,2026-12-27T11:31:49.890Z,5,0,0,failed,NJDG page india failed: page has no dashboard figures
 2026-12-27,daily,2026-12-27T12:53:01.500Z,2026-12-27T13:24:29.445Z,802,765,0,ok,
 2026-12-27,weekly,2026-12-27T13:24:30.672Z,2026-12-27T14:02:56.026Z,1533,765,0,ok,
+2026-12-28,daily,2026-12-28T02:23:22.675Z,2026-12-28T02:47:53.741Z,802,765,0,ok,
+2026-12-28,high_courts,2026-12-28T03:47:57.569Z,2026-12-28T03:48:26.545Z,7,25,1,ok,High Court of Jammu and Kashmir is not in NJDG's High Court list
+2026-12-28,supreme_court,2026-12-28T03:48:26.549Z,2026-12-28T03:48:26.948Z,1,1,0,ok,
