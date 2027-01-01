@@ -116,3 +116,6 @@ read_on,run,started_at,finished_at,requests,rows,gaps,status,note
 2026-12-31,daily,2026-12-31T01:30:46.568Z,2026-12-31T02:06:30.614Z,802,765,0,ok,
 2026-12-31,high_courts,2026-12-31T02:06:32.015Z,2026-12-31T02:07:10.507Z,7,25,1,ok,High Court of Jammu and Kashmir is not in NJDG's High Court list
 2026-12-31,supreme_court,2026-12-31T02:07:10.513Z,2026-12-31T02:07:10.948Z,1,1,0,ok,
+2027-01-01,daily,2027-01-01T01:30:46.557Z,2027-01-01T02:07:06.537Z,802,765,0,ok,
+2027-01-01,high_courts,2027-01-01T02:07:07.841Z,2027-01-01T02:08:02.686Z,7,25,1,ok,High Court of Jammu and Kashmir is not in NJDG's High Court list
+2027-01-01,supreme_court,2027-01-01T02:08:02.689Z,2027-01-01T02:08:03.628Z,1,1,0,ok,
