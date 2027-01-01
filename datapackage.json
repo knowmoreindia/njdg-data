@@ -21,7 +21,8 @@
       "name": "daily",
       "path": [
         "data/daily/2026-11.csv",
-        "data/daily/2026-12.csv"
+        "data/daily/2026-12.csv",
+        "data/daily/2027-01.csv"
       ],
       "format": "csv",
       "description": "One row per district per day",
@@ -814,7 +815,8 @@
       "name": "high-court-measures",
       "path": [
         "data/high-courts/measures/2026-11.csv",
-        "data/high-courts/measures/2026-12.csv"
+        "data/high-courts/measures/2026-12.csv",
+        "data/high-courts/measures/2027-01.csv"
       ],
       "format": "csv",
       "description": "All High Courts together by day, one row per case kind and figure",
